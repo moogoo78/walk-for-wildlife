@@ -1,0 +1,8 @@
+# GitHub Pages（Jekyll）建置設定：排除非網站用的檔案，不發布到網站上
+exclude:
+  - docs/
+  - scripts/
+  - source/
+  - CLAUDE.md
+  - README.md
+  - LICENSE
