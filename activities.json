@@ -1,0 +1,2833 @@
+{
+  "as_of": "2026-12-15",
+  "type_categories": {
+    "記者會": "政策倡議",
+    "聲明／連署": "政策倡議",
+    "政策倡議": "政策倡議",
+    "政策遊說": "政策遊說",
+    "宣導貼文": "議題宣導",
+    "受訪": "議題宣導",
+    "遊行": "實體活動",
+    "擺攤": "實體活動",
+    "演講／座談": "實體活動",
+    "獲獎": "其他",
+    "其他": "其他"
+  },
+  "events": [
+    {
+      "id": "26-038",
+      "date": "2026-12-15",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "中興大學自然生態保育社「當寵物走進野外：從遊蕩犬貓與野生動物的衝突到公民行動」講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "國立中興大學雲平樓 F12 演講廳",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/nchuswan/posts/pfbid0P8ZSkoU3weaFHkHiaEDFC2Mf9K84UQw6tNpFuPcQxdickAgeeSb8yyDs8vuXguv7l"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-027",
+      "date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "《野，不遠－野生動物保育祭》擺攤",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "小湘的羽毛世界、野灣、挺挺動物應援團",
+      "location": "高雄駁二藝術特區 P2倉庫",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02EvBgvn44oRkaV7gGyQ8ovacZ9rGxpskfJHXFe6Rm2RHKJEomgbm53KnUpRmWUAzpl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-018",
+      "date": "2026-11-30",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "寵物展自動洗狗機爭議",
+      "topics": [
+        "動物福利"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [],
+      "reports": [
+        {
+          "date": "2026-11-30",
+          "outlet": "TVBS",
+          "title": "自動洗狗機惹議！狗狗「扒門」畫面瘋傳獸醫驚呼：寵物不能當碗洗",
+          "url": "https://news.tvbs.com.tw/life/4058550"
+        },
+        {
+          "date": "2026-11-30",
+          "outlet": "鏡報",
+          "title": "自動洗狗機挨轟！毛孩苦撐45分鐘「焦慮狂抓門」 潘慧如氣炸發聲",
+          "url": "https://www.mirrordaily.news/story/101188"
+        }
+      ]
+    },
+    {
+      "id": "26-035",
+      "date": "2026-11-18",
+      "type": "政策遊說",
+      "category": "政策遊說",
+      "title": "台北市長候選人沈伯洋競選團隊、陳培瑜立委邀請生態專家團體交流：台北市保育議題",
+      "topics": [
+        "野生動物保育",
+        "選舉"
+      ],
+      "role": "受邀出席",
+      "participants": null,
+      "partners": "台灣猛禽研究會、臺灣蜻蜓學會、台灣野生動物救傷與保育學會、出外講台語、臺灣爬行類動物保育協會、中華民國自然生態保育協會；中研院鍾國芳研究員、台大曾惠芸副教授、師大林思民特聘教授",
+      "location": "",
+      "result": "候選人團隊主動邀約，與生態團體面對面討論台北市保育議題；聯盟公開歡迎各黨派、各選區候選人聯繫交流",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02rTdZqDg29e8P1fVRXLVeUnwKPsZ5zefg4k5tVizRJ5ciFSNmbTMQcbfFfQNiy6Gul"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-017",
+      "date": "2026-11-15",
+      "type": "政策倡議",
+      "category": "政策倡議",
+      "title": "籲台北市長候選人將生物多樣性納入城市治理",
+      "topics": [
+        "生物多樣性政策",
+        "選舉"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02jUuSgfDmCueMh3Yu8QpyZT3sNtS5DGZ9CvH4h9jQ2MXiiGEM5eP9GsdQhns1zV1Xl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-15",
+          "outlet": "UDN",
+          "title": "遊蕩犬問題衝突 保育團體籲北市長候選人將生物多樣性納入城市治理",
+          "url": "https://udn.com/news/story/7470/9879803"
+        }
+      ]
+    },
+    {
+      "id": "26-031",
+      "date": "2026-11-10",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "花蓮中原國小《犬貓安居、生態永續》校園講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "花蓮中原國小",
+      "result": "",
+      "links": [],
+      "reports": []
+    },
+    {
+      "id": "26-030",
+      "date": "2026-11-04",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "華僑高中《犬貓安居、生態永續》校園講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "新北市華僑高中",
+      "result": "",
+      "links": [],
+      "reports": []
+    },
+    {
+      "id": "26-029",
+      "date": "2026-10-29",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "芳苑國中《犬貓安居、生態永續》校園講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "彰化縣芳苑國中",
+      "result": "",
+      "links": [],
+      "reports": []
+    },
+    {
+      "id": "26-028",
+      "date": "2026-10-19",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "苗栗農工《犬貓安居、生態永續》校園講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "苗栗農工",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02pKuHCtWn4cFQBkMLMLA6pPrTNXauRfT9eajtdqe1sXS3cTWJWCfDyKNvYEyr2x4Vl&id=100057058196175"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-016",
+      "date": "2026-10-17",
+      "end_date": "2026-10-18",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "關渡鳥博（2026 臺北國際賞鳥博覽會）擺攤",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "台北市野鳥學會",
+      "location": "關渡自然公園",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0tzvoyzdkLjRDV4qtvx7e9XjZ4bviYZLJEiYYD5QSigUPHbhi4q23cv9QyFTAjTV8l"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-015",
+      "date": "2026-10-01",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "青年團體提 11 項優先法案，籲立院跨黨派加速審議",
+      "topics": [
+        "動保法"
+      ],
+      "role": "共同主辦",
+      "participants": null,
+      "partners": "青年思潮等 12 個團體",
+      "location": "立法院研究大樓 101 室",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/%E7%AB%8B%E6%B3%95%E9%99%A2%E6%96%B0%E6%9C%83%E6%9C%9F%E9%96%8B%E8%AD%B0%E6%84%9F%E8%AC%9D-%E5%8F%B0%E7%81%A3%E9%9D%92%E5%B9%B4%E6%80%9D%E6%BD%AE%E9%82%80%E8%AB%8B%E8%81%AF%E7%9B%9F%E5%8F%83%E5%8A%A0%E7%AB%8B%E9%99%A2%E6%96%B0%E6%9C%83%E6%9C%9F%E9%9D%92%E5%B9%B4%E5%84%AA%E5%85%88%E6%B3%95%E6%A1%88%E8%A8%98%E8%80%85%E6%9C%83%E8%AE%93%E6%88%91%E5%80%91%E6%9C%89%E6%A9%9F%E6%9C%83%E8%AA%AA%E6%98%8E%E5%B0%8D%E5%8B%95%E7%89%A9%E4%BF%9D%E8%AD%B7%E6%B3%95%E4%BF%AE%E6%B3%95%E7%9A%84%E6%9C%9F%E5%BE%85%E5%8B%95%E7%89%A9%E4%BF%9D%E8%AD%B7%E6%B3%95%E5%BE%9E1998%E5%B9%B4%E5%88%B6%E5%AE%9A%E8%87%B3%E4%BB%8A%E8%BF%91%E4%B8%89%E5%8D%81%E5%B9%B4%E4%BE%86%E5%B7%B2%E7%B6%93%E6%AD%B7%E5%8D%81/122250753794055226/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-01",
+          "outlet": "CNA",
+          "title": "青年團體提11項優先法案籲立院跨黨派加速審議",
+          "url": "https://www.cna.com.tw/news/aipl/202610010108.aspx"
+        },
+        {
+          "date": "2026-10-01",
+          "outlet": "中時",
+          "title": "立院新會期強碰選舉 青年憂法案遭忽視籲「11大法案優先推動」",
+          "url": "https://www.chinatimes.com/realtimenews/20261001002617-260405"
+        },
+        {
+          "date": "2026-10-01",
+          "outlet": "醒報",
+          "title": "公民權、動保與租房青年盼列優先法案",
+          "url": "https://www.anntw.com/articles/20261001-dDiD"
+        }
+      ]
+    },
+    {
+      "id": "26-014",
+      "date": "2026-09-19",
+      "type": "遊行",
+      "category": "實體活動",
+      "title": "第三屆「為野生動物而走」遊行",
+      "topics": [
+        "遊蕩動物管理",
+        "生物多樣性政策"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://walkforwildlife.org.tw/event.html"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-09-19",
+          "outlet": "CNA",
+          "title": "為野生動物而走民團籲動保政策納生態影響",
+          "url": "https://www.cna.com.tw/news/ahel/202609190157.aspx"
+        },
+        {
+          "date": "2026-09-19",
+          "outlet": "UDN",
+          "title": "千人為野生動物而走籲遊蕩動物管理採TNSA、由人類認養浪浪",
+          "url": "https://udn.com/news/story/7470/9765134"
+        },
+        {
+          "date": "2026-09-19",
+          "outlet": "UDN",
+          "title": "影／為野生動物而走遊行下午登場呼籲政府重視生態多樣性",
+          "url": "https://udn.com/news/story/7470/9764830"
+        },
+        {
+          "date": "2026-09-19",
+          "outlet": "中時",
+          "title": "加強管制遊蕩動物！野保團體號召千人上街遊行籲候選人關注",
+          "url": "https://www.chinatimes.com/realtimenews/20260919003351-260405"
+        },
+        {
+          "date": "2026-09-19",
+          "outlet": "自由",
+          "title": "要求積極處理遊蕩犬貓、重視生物多樣性3千人為野生動物而走",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5579475"
+        },
+        {
+          "date": "2026-09-21",
+          "outlet": "窩窩",
+          "title": "3000人響應第三屆野動遊行籲公共政策納生態",
+          "url": "https://wuo-wuo.com/report/instantnews/2499-20260921news_walkforwildlife"
+        },
+        {
+          "date": "2026-09-29",
+          "outlet": "政大大學報",
+          "title": "為野生動物而走遊行籲考量生態觀點",
+          "url": "https://www.peopo.org/news/858932"
+        }
+      ]
+    },
+    {
+      "id": "26-034",
+      "date": "2026-09-15",
+      "end_date": "2026-09-26",
+      "type": "其他",
+      "category": "其他",
+      "title": "標註你選區的候選人｜讓野生動物成為地方選舉必答題",
+      "topics": [
+        "選舉"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "康麝森活（獎品贊助）",
+      "location": "",
+      "result": "4 位議員候選人到遊行現場支持；取得多位候選人聯繫；促成台北市長候選人沈伯洋團隊主動邀約拜訪",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/%E6%A8%99%E8%A8%BB%E4%BD%A0%E9%81%B8%E5%8D%80%E7%9A%84%E5%80%99%E9%81%B8%E4%BA%BA-%E8%AE%93%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E6%88%90%E7%82%BA%E5%9C%B0%E6%96%B9%E9%81%B8%E8%88%89%E5%BF%85%E7%AD%94%E9%A1%8C-11-%E6%9C%88-28-%E6%97%A5%E6%88%91%E5%80%91%E5%B0%87%E9%81%B8%E5%87%BA%E4%B8%8B%E4%B8%80%E5%B1%86%E5%9C%B0%E6%96%B9%E9%A6%96%E9%95%B7%E8%88%87%E6%B0%91%E6%84%8F%E4%BB%A3%E8%A1%A8-%E5%80%99%E9%81%B8%E4%BA%BA%E5%A6%82%E6%9E%9C%E8%AA%AA%E8%87%AA%E5%B7%B1%E6%94%AF%E6%8C%81%E4%BF%9D%E8%82%B2%E6%88%91%E5%80%91%E6%83%B3%E5%95%8F%E5%BE%97%E6%9B%B4%E5%85%B7%E9%AB%94-%E6%94%BE%E9%A4%8A%E6%80%8E%E9%BA%BC%E7%AE%A1-%E8%A1%9D/122248971134055226/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-013",
+      "date": "2026-09-15",
+      "end_date": "2026-09-16",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "遊行行前記者會：公共政策納入生態觀點四大訴求",
+      "topics": [
+        "遊蕩動物管理",
+        "生物多樣性政策"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [],
+      "reports": [
+        {
+          "date": "2026-09-15",
+          "outlet": "CTWANT",
+          "title": "「為野生動物而走」9／19登場保育團體籲「公共政策納生態」",
+          "url": "https://www.ctwant.com/article/498091/"
+        },
+        {
+          "date": "2026-09-15",
+          "outlet": "FocusTaiwan",
+          "title": "Wildlife campaigners call for proactive over reactive policymaking",
+          "url": "https://focustaiwan.tw/society/202609150013"
+        },
+        {
+          "date": "2026-09-15",
+          "outlet": "Rti",
+          "title": "「為野生動物而走」9/19登場保育團體籲公共政策納生態",
+          "url": "https://www.rti.org.tw/news?uid=3&pid=231929"
+        },
+        {
+          "date": "2026-09-15",
+          "outlet": "UDN",
+          "title": "第3屆為野生動物而走19日登場保育團體：遊蕩動物管理應走向TNSA",
+          "url": "https://udn.com/news/story/7470/9755377"
+        },
+        {
+          "date": "2026-09-15",
+          "outlet": "UDN",
+          "title": "影／公共政策缺乏生態觀點為野生動物而走行動聯盟提4大訴求",
+          "url": "https://udn.com/news/story/7470/9755562"
+        },
+        {
+          "date": "2026-09-15",
+          "outlet": "自由",
+          "title": "9/19為野生動物而走遊行保育團體提4訴求：別等生態受傷才善後",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5574451"
+        },
+        {
+          "date": "2026-09-16",
+          "outlet": "TaipeiTimes",
+          "title": "Taipei march to demand ecology-friendly policies",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/09/16/2003864353"
+        },
+        {
+          "date": "2026-09-16",
+          "outlet": "環資",
+          "title": "「為野而走」遊行週六登場主辦方訴求成立生物多樣性專責委員會",
+          "url": "https://e-info.org.tw/node/243878"
+        }
+      ]
+    },
+    {
+      "id": "26-012",
+      "date": "2026-08-21",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "狂犬病風險區納「責任餵食」：促衛福部、農業部統一防疫標準",
+      "topics": [
+        "遊蕩動物管理",
+        "防疫"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "回應衛福部 8/19 對「全面禁止餵食」連署提案的回應",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/%E8%A1%9B%E7%A6%8F%E9%83%A8%E8%AA%AA%E4%B8%8D%E8%A6%81%E6%8E%A5%E8%A7%B8%E8%BE%B2%E6%A5%AD%E9%83%A8%E5%8D%BB%E5%9C%A8%E7%96%AB%E5%8D%80%E6%8E%A8%E8%B2%AC%E4%BB%BB%E9%A4%B5%E9%A3%9F-%E7%8B%82%E7%8A%AC%E7%97%85%E9%98%B2%E7%96%AB%E9%9B%A3%E9%81%93%E5%8F%AF%E4%BB%A5%E4%B8%80%E5%80%8B%E9%83%A8%E6%9C%83%E8%AA%AA%E4%B8%80%E5%A5%97-%E5%85%AC%E5%85%B1%E6%94%BF%E7%AD%96%E7%B6%B2%E8%B7%AF%E5%8F%83%E8%88%87%E5%B9%B3%E5%8F%B0%E5%85%A8%E9%9D%A2%E7%A6%81%E6%AD%A2%E9%A4%B5%E9%A3%9F%E6%8F%90%E6%A1%888%E6%9C%8819%E6%97%A5%E6%94%B6%E5%88%B0%E8%A1%9B%E7%A6%8F%E9%83%A8%E6%AD%A3%E5%BC%8F%E5%9B%9E%E6%87%89-%E8%A1%9B%E7%A6%8F%E9%83%A8%E8%A1%A8%E7%A4%BA%E7%8B%82%E7%8A%AC%E7%97%85%E9%98%B2/122246787752055226/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-21",
+          "outlet": "UDN",
+          "title": "影／憂遊蕩犬貓助長狂犬病擴散環團籲禁高風險區餵食",
+          "url": "https://udn.com/news/story/7470/9705601"
+        },
+        {
+          "date": "2026-08-21",
+          "outlet": "鏡週刊",
+          "title": "狂犬病風險區納「責任餵食」 野保團體促衛福部、農業部統一防疫標準",
+          "url": "https://www.mirrormedia.mg/story/20260821-159pol-165736"
+        }
+      ]
+    },
+    {
+      "id": "26-011",
+      "date": "2026-06-25",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "穿山甲幼獸 6 成死於犬殺：籲生態熱區禁餵、跨縣市治理",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "屏科大研究團隊、台灣石虎保育協會、台灣蠻野心足生態協會、野灣野生動物保育協會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02s2HqP7J3V8hie3oMdXKRN372V5Dfky1SsL6Sv8Pw9mUrZcX8NfwiS36G6uwL89oTl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-06-23",
+          "outlet": "窩窩",
+          "title": "學者追蹤發現兩斷頭穿山甲，現場遊蕩犬足跡密布（更新：保育團體籲管理「移動式捕獸夾」）",
+          "url": "https://wuo-wuo.com/report/instantnews/2447-20260623pangolinnohead"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "CNA",
+          "title": "民團憂遊蕩動物威脅生態 籲建立跨縣市治理機制",
+          "url": "https://www.cna.com.tw/news/aipl/202606250151.aspx"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "PTS",
+          "title": "屏科大學者監測10穿山甲幼獸 5年間已有6隻死於遊蕩犬攻擊",
+          "url": "https://news.pts.org.tw/article/814654"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "UDN",
+          "title": "影／才離開媽媽1個月！穿山甲幼獸「花生」疑遭遊蕩犬咬死 最後身影曝",
+          "url": "https://udn.com/news/amp/story/7327/9586507"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "UDN",
+          "title": "野保團體：七成小穿山甲來不及長大 遭遊蕩犬攻擊致死超過八成",
+          "url": "https://udn.com/news/amp/story/7470/9588596"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "UDN",
+          "title": "影／小穿山甲六成死亡來自遊蕩犬攻擊 動保團體呼籲政府重視",
+          "url": "https://udn.com/news/amp/story/7470/9587505"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "中時",
+          "title": "6成幼年穿山甲死於犬隻攻擊 動團籲生態熱區禁餵法制化",
+          "url": "https://www.chinatimes.com/realtimenews/20260625001851-260405"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "自由",
+          "title": "小穿山甲遭遊蕩犬獵殺 動保團體籲：生態熱區禁餵、跨縣市共治",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5483689"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "農傳媒",
+          "title": "屏科大追蹤幼年穿山甲6成死於犬殺 野保救傷案件4成遭犬攻擊",
+          "url": "https://www.agriharvest.tw/archives/137160/"
+        },
+        {
+          "date": "2026-06-25",
+          "outlet": "鏡週刊",
+          "title": "小穿山甲疑遭犬殺！動物團體召開記者會呼籲：生態熱區禁餵食、放養犬隻",
+          "url": "https://www.mnews.tw/story/mm-20260625-159pol-222738"
+        },
+        {
+          "date": "2026-06-29",
+          "outlet": "原視",
+          "title": "穿山甲遭犬攻擊致死 民團籲正視遊蕩犬問題",
+          "url": "https://news.ipcf.org.tw/205177"
+        },
+        {
+          "date": "2026-06-30",
+          "outlet": "Newtalk",
+          "title": "高雄馬頭山遊蕩犬群聚為患 嚴重威脅生態環境、野生動物及居民安全",
+          "url": "https://newtalk.tw/news/view/2026-06-30/1044341"
+        }
+      ]
+    },
+    {
+      "id": "26-033",
+      "date": "2026-06-12",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "武陵高中流浪動物關愛社 動物保護講座",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": 43,
+      "partners": "",
+      "location": "桃園市立武陵高中",
+      "result": "",
+      "links": [],
+      "reports": []
+    },
+    {
+      "id": "26-036",
+      "date": "2026-05-27",
+      "type": "政策遊說",
+      "category": "政策遊說",
+      "title": "1959 動保專線「遊蕩犬損害案件」縣市統計標準化備註機制（114 年以前僅彰化縣有對案情做「遊蕩犬造成家禽損害」標示，致其他縣市無資料）",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "邱志偉、鍾佳濱立委（提案）；賴瑞隆、張雅琳立委（連署）",
+      "location": "立法院經濟委員會",
+      "result": "聯盟協助促成中央總預算案審議提案【98】：要求農業部規範各縣市受理 1959 遊蕩犬案件時，建立標準化案情備註（農損、交通事故、生態衝擊等類型）。後續已收到公文，表示確實辦理",
+      "links": [
+        {
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2026052075/details?meetingDate=115/05/27"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-032",
+      "date": "2026-05-22",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "育達高中動物保護社團《SDGs-當寵物走進野外—流浪犬貓與野生動物的衝突》講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "育達高中",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/YUDAFashionStyle/posts/pfbid02Hvof4knKdV51td36sH1NeAz1CdckruRSq18JfsqF4G2oyCDAZurnAiyYnpGzGbFil"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-010",
+      "date": "2026-05-05",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "北市大規模投放滅鼠藥：鳳頭蒼鷹 92% 檢出鼠藥，籲建立監測",
+      "topics": [
+        "野生動物保育",
+        "防疫"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "臺灣爬行類動物保育協會、台灣猛禽研究會、病媒生態專家劉鎮、台北市議員何孟樺",
+      "location": "",
+      "result": "北市府回應：投藥為最後手段",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0ghPDYuE9jzezZ5R3GgoFRVZg93SHpk9iLfRp2xyBqstVTb741ojywoAji999qnoRl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-05-05",
+          "outlet": "CNA",
+          "title": "防治鼠患 民團：應兼顧生態與公共衛生",
+          "url": "https://www.cna.com.tw/news/ahel/202605050108.aspx"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "PTS",
+          "title": "野保團體憂滅鼠藥危害猛禽 北市府：投藥為最後手段",
+          "url": "https://news.pts.org.tw/article/806796"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "TVBS",
+          "title": "北市鼠患升溫！野保團體憂投藥有風險 綠：蔣市府別躲在數字後",
+          "url": "https://news.tvbs.com.tw/politics/3195830"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "UDN",
+          "title": "滅鼠藥反害到鳳頭蒼鷹…動保團體：北北基死亡蒼鷹9成2檢出老鼠藥",
+          "url": "https://udn.com/news/story/7470/9482412"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "UDN",
+          "title": "影／憂破壞都市生態平衡 民團籲勿過度依賴藥劑控制鼠患",
+          "url": "https://udn.com/news/story/7266/9482604"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "三立",
+          "title": "台北大規模投滅鼠藥！民團、議員憂食物鏈毒素累積 恐養出「超級老鼠」",
+          "url": "https://www.setn.com/News.aspx?NewsID=1833826"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "中嘉",
+          "title": "北市鼠患防治爭議 民團:濫用鼠藥恐致生態失衡",
+          "url": "https://news.homeplus.net.tw/single/300399"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "大台北新聞",
+          "title": "北市大規模投藥 恐培養鼠王、釀生態浩劫",
+          "url": "https://www.facebook.com/watch/?v=26533192229709637"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "大紀元",
+          "title": "白天發現老鼠是警訊 專家：「廚餘」是防鼠破口",
+          "url": "https://www.epochtimes.com/b5/26/5/5/n14757241.htm"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "客家",
+          "title": "臺北市鬧鼠患大規模用藥 民團憂生態鏈影響",
+          "url": "https://www.hakkatv.org.tw/news-detail/1777956160618299"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "工商",
+          "title": "滅鼠藥淪生態殺手？專家揭「生態空窗期」：恐致鼠患大反彈",
+          "url": "https://www.ctee.com.tw/news/20260505701118-431401"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "新生報",
+          "title": "台北鼠害擬投藥 議員批濫用藥劑恐生態失衡寵物中毒",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E9%BC%A0%E5%AE%B3%E6%93%AC%E6%8A%95%E8%97%A5-%E8%AD%B0%E5%93%A1%E6%89%B9%E6%BF%AB%E7%94%A8%E8%97%A5%E5%8A%91%E6%81%90%E7%94%9F%E6%85%8B%E5%A4%B1%E8%A1%A1%E5%AF%B5%E7%89%A9%E4%B8%AD%E6%AF%92-093834840.html"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "環資",
+          "title": "北市滅鼠藥爭議延燒 團體籲先建監測機制 無差別投藥恐致生態浩劫",
+          "url": "https://e-info.org.tw/node/243391"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "自由",
+          "title": "北市大量投藥滅鼠 野保團體憂養超級鼠王、釀猛禽爬蟲生態浩劫",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5425796"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "農傳媒",
+          "title": "北基鳳頭蒼鷹檢出鼠藥達92% 野保團體今籲啟動系統監測 投藥是最後一道防線",
+          "url": "https://www.agriharvest.tw/archives/135454/"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "醒報",
+          "title": "亂投藥致老鼠生抗藥性 野保團體籲加速清消",
+          "url": "https://www.anntw.com/articles/20260505-Ayz2"
+        },
+        {
+          "date": "2026-05-06",
+          "outlet": "窩窩",
+          "title": "民團示警鼠藥危害、籲監測管理 市府稱已精準用藥",
+          "url": "https://wuo-wuo.com/report/instantnews/2414-20260506news-rat"
+        },
+        {
+          "date": "2026-05-19",
+          "outlet": "報導者",
+          "title": "【鼠患10問】從家戶到社區，暖化、都更與垃圾治理的城市防鼠大作戰",
+          "url": "https://www.twreporter.org/a/urban-rat-crisis"
+        }
+      ]
+    },
+    {
+      "id": "26-009",
+      "date": "2026-05-04",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "師大浪貓「豆豆」車禍亡：籲犬貓終止流浪、回歸管領",
+      "topics": [
+        "遊蕩動物管理",
+        "動物福利"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "關心羚獸醫師、拼圖喵中途之家、張雅琳立委",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02zQHVA8ThvrDLYJdzqkKvFgNQtrrdDgbWiePnW3AaBnNCi3vwJn5ZxnCVVNqU3oT2l"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-05-04",
+          "outlet": "UDN",
+          "title": "影／師大浪貓「豆豆」之死揭動保問題 民團籲讓犬貓終止流浪",
+          "url": "https://pets.udn.com/pets/story/122674/9480094"
+        },
+        {
+          "date": "2026-05-04",
+          "outlet": "UDN",
+          "title": "師大浪貓「豆豆」車禍亡 保育團體：遊蕩誤認自由致悲劇 籲政府檢討",
+          "url": "https://udn.com/news/story/7470/9480485"
+        },
+        {
+          "date": "2026-05-04",
+          "outlet": "經濟日報",
+          "title": "民團籲強化收容與認養終止犬貓流浪悲劇",
+          "url": "https://money.udn.com/money/story/7307/9480276"
+        },
+        {
+          "date": "2026-05-04",
+          "outlet": "華人今日網",
+          "title": "師大浪貓「豆豆」之死揭動保問題 民團籲讓犬貓終止流浪",
+          "url": "https://www.chinesedaily.com/article/detail-687806.html"
+        },
+        {
+          "date": "2026-05-04",
+          "outlet": "鏡報",
+          "title": "師大浪貓「豆豆」遭車兩度輾壓亡 綠委疾呼強化制度：別把遊蕩當成自由",
+          "url": "https://www.mirrordaily.news/story/58991"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "UDN",
+          "title": "師大浪貓「豆豆」車禍亡 民團：遊蕩動物回歸管領體系",
+          "url": "https://udn.com/news/story/7470/9481734"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "人間福報",
+          "title": "師大浪貓車禍亡 民團籲終止犬貓流浪",
+          "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=933755"
+        },
+        {
+          "date": "2026-05-05",
+          "outlet": "窩窩",
+          "title": "流浪20年、街貓豆豆車禍亡 民團：犬貓應回歸家庭",
+          "url": "https://wuo-wuo.com/report/instantnews/2413-20260505news-dodocat"
+        },
+        {
+          "date": "2026-05-07",
+          "outlet": "東周網",
+          "title": "師大地標街貓慘遭車輛輾壓亡 肇事司機不顧而去",
+          "url": "https://eastweek.stheadline.com/pets/18956/"
+        }
+      ]
+    },
+    {
+      "id": "26-008",
+      "date": "2026-04-29",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "遊蕩犬 5 年釀 42 死 1.4 萬傷、估年損 36.4 億，籲凍結動保預算終結「資源錯置」",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "台灣石虎保育協會、臺灣爬行類動物保育協會、野灣野生動物保育協會、台灣機車路權促進會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0EYM31eCokuCQz5a38Gw48VjYRzcHxQxMnLh3SwfXHTAaVCjYtrvmwCruiPAZtP9Ll"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-04-29",
+          "outlet": "UDN",
+          "title": "遊蕩犬5年釀42死1.4萬傷估年損36.4億元 民團籲凍結動保預算",
+          "url": "https://udn.com/news/story/7470/9471250"
+        },
+        {
+          "date": "2026-04-29",
+          "outlet": "中時",
+          "title": "遊蕩犬釀36億損失42死！民團怒轟管理失能、籲凍結預算",
+          "url": "https://wantrich.chinatimes.com/news/20260429900965-420501"
+        },
+        {
+          "date": "2026-04-29",
+          "outlet": "經濟日報",
+          "title": "民團指遊蕩犬年損社會36.4億元 籲提減量計畫",
+          "url": "https://money.udn.com/money/amp/story/7307/9471570"
+        },
+        {
+          "date": "2026-04-29",
+          "outlet": "自由",
+          "title": "遊蕩犬5年釀42死1.4萬傷民團籲餵食者視同飼主、公開損害數據",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5419649"
+        }
+      ]
+    },
+    {
+      "id": "26-007",
+      "date": "2026-04-21",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "東森深度報導：浪犬圍攻 7 旬嬤、「定期餵養算飼主」",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02WNUUnFMw8aYWPVGjdrYckaQ8fTu6gLQnhs3PNGnzpWTL1U6xsKRoMcJFwBav7EdSl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-04-21",
+          "outlet": "東森",
+          "title": "【東森深度報導】浪犬圍攻 7旬嬤200處傷口 「定期餵養算飼主」引激辯",
+          "url": "https://www.youtube.com/watch?v=z7jocbj-puc"
+        }
+      ]
+    },
+    {
+      "id": "26-006",
+      "date": "2026-04-10",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "動物用藥新制紛爭",
+      "topics": [
+        "動物福利"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0cyUXkE7iMSJa6snH78m9MDbhdZzP41pUgeC2kBLayM7nWFyKYSxtdktXTrQpok9Pl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-04-10",
+          "outlet": "窩窩",
+          "title": "動物用藥新制紛爭多農業部拍板延後上路時間",
+          "url": "https://wuo-wuo.com/report/instantnews/2395-vet-medicine-0410"
+        }
+      ]
+    },
+    {
+      "id": "26-005",
+      "date": "2026-03-27",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "反對「餵食免責論」，農業部應說清楚誰負責",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "蠻野心足生態協會、安全駕駛監督聯盟-安駕盟、台灣機車路權促進會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0FVH8ZaqSjFH5AdjUfTS7W31sJiJnThvv9dhx8iJPXuwWrW9WQXCd3ADKd8gGHVZal"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-03-27",
+          "outlet": "UDN",
+          "title": "觀音指示餵狗…「愛媽」有沒有飼主責任？野保、動保團體要農業部說清楚",
+          "url": "https://udn.com/news/story/7470/9406578"
+        },
+        {
+          "date": "2026-03-27",
+          "outlet": "中時",
+          "title": "人犬衝突不斷! 民團籲餵食者應負擔飼主責任",
+          "url": "https://www.chinatimes.com/realtimenews/20260327002895-260405?chdtv"
+        },
+        {
+          "date": "2026-03-27",
+          "outlet": "民視",
+          "title": "婦人遭三犬圍攻「全身傷」 民團質疑「這原因」釀禍",
+          "url": "https://sport.ftvnews.com.tw/news/detail/2026327L04M1"
+        },
+        {
+          "date": "2026-03-27",
+          "outlet": "農傳媒",
+          "title": "動團不滿因餵食浪犬被當飼主開罰 農業部：持續強化「飼主」認定 使執法具一致性",
+          "url": "https://www.agriharvest.tw/archives/134531/"
+        },
+        {
+          "date": "2026-03-30",
+          "outlet": "UDN",
+          "title": "高雄數百隻浪浪躲工業區外人餵食責任難定 野保團體：應按車禍肇責比",
+          "url": "https://udn.com/news/story/7470/9409988"
+        },
+        {
+          "date": "2026-03-30",
+          "outlet": "環資",
+          "title": "餵食遊蕩犬該不該負責？ 愛爸愛媽陳情農業部野生動物聯盟協路權團體隔空反擊",
+          "url": "https://e-info.org.tw/node/243247"
+        }
+      ]
+    },
+    {
+      "id": "26-004",
+      "date": "2026-03-21",
+      "type": "獲獎",
+      "category": "其他",
+      "title": "理事長推動「為野生動物而走」倡議運動，入圍環境部環保青年領袖",
+      "topics": [
+        "其他"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1VeH12MNty/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-003",
+      "date": "2026-03-10",
+      "end_date": "2026-03-12",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "全國 NGOs 環境會議，遊蕩動物議題遭拒，動保議題一言堂",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "台灣蠻野心足生態協會、台灣石虎保育協會、台南社大環境小組、台灣猛禽研究會、臺灣蜻蜓學會、挺挺動物應援團、臺灣爬行類動物保育協會、臺灣野灣野生動物保育協會、台灣野生動物救傷與保育學會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid062H9mY9HySDf4m8n6P5kZZHP7rVFVUgPtMufnGxA5B3ABKMDctRUPxiNdxVdibsLl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-03-10",
+          "outlet": "UDN",
+          "title": "影／全國NGOs環境會議民團怒批動保提案遭否決",
+          "url": "https://udn.com/news/story/7266/9370542"
+        },
+        {
+          "date": "2026-03-10",
+          "outlet": "中時",
+          "title": "全國NGOs環境會議登場！保育團體抗議流浪犬貓提案遭否決",
+          "url": "https://turnnewsapp.com/livenews/life/20260310001927-260405"
+        },
+        {
+          "date": "2026-03-12",
+          "outlet": "環資",
+          "title": "全國NGOs環境會議票選反焚化爐最迫切 野保團體不滿提案遭否決【涉己新聞】",
+          "url": "https://e-info.org.tw/node/243167"
+        }
+      ]
+    },
+    {
+      "id": "26-002",
+      "date": "2026-01-28",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "籲動保法修法補上「責任」機制，駁斥修法謠言",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0ihh6oWP2cc1Kujd6J19NZbTmu4K4NYygncavuT3omL9t1M6QwtcgrEkFiW1tbaKql"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-01-28",
+          "outlet": "PTS",
+          "title": "《動保法》擬餵食者視同飼主？農業部：無共識前不應貿然立法",
+          "url": "https://news.pts.org.tw/article/792731"
+        },
+        {
+          "date": "2026-01-28",
+          "outlet": "UDN",
+          "title": "長期餵養遊蕩犬是不是飼主？保育團體：動保不是口號責任不能缺席",
+          "url": "https://udn.com/news/story/7470/9293092"
+        },
+        {
+          "date": "2026-01-28",
+          "outlet": "自由",
+          "title": "民團對禁止餵養遊蕩犬貓無共識農業部長陳駿季：不會貿然推動修法",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5324432"
+        }
+      ]
+    },
+    {
+      "id": "26-053",
+      "date": "2026-01-26",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "動物行為暨生態研討會「以機器學習探索遊蕩犬飼主認定之司法實務：對保育管理的啟示」演講",
+      "topics": [
+        "動保法"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0GREDfhg7LkTdABpEsacR4eiNRtPhE3JFpvKkwuzoQavZ9UBMrWRdovsWKuuQgz1Ml"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "26-001",
+      "date": "2026-01-05",
+      "end_date": "2026-01-08",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "動保法修法「衝突熱區禁餵」等議題受訪",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [],
+      "reports": [
+        {
+          "date": "2026-01-05",
+          "outlet": "UDN",
+          "title": "愛心人士稱衝突熱區禁餵等同餓死犬貓 保育團體：補救制度失靈的關鍵",
+          "url": "https://udn.com/news/story/7470/9245194"
+        },
+        {
+          "date": "2026-01-05",
+          "outlet": "工商",
+          "title": "衝突熱區法制化恐餓死犬貓？野保：可補救失靈制度",
+          "url": "https://www.ctee.com.tw/news/20260105700879-431401"
+        },
+        {
+          "date": "2026-01-06",
+          "outlet": "UDN",
+          "title": "遊蕩犬貓及餵食點成偵搜犬最大困擾 保育團體：應重視衝突管理",
+          "url": "https://udn.com/news/story/7470/9248469"
+        },
+        {
+          "date": "2026-01-08",
+          "outlet": "UDN",
+          "title": "影／動保團體呼籲「動保法」修法要補上「責任」機制",
+          "url": "https://video.udn.com/news/1318264"
+        }
+      ]
+    },
+    {
+      "id": "25-044",
+      "date": "2025-12-30",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "《動保法》修法提案評比：38 項提案僅 1 項納衝突管理、僅 8 位立委達標",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "共同主辦",
+      "participants": null,
+      "partners": "台灣蠻野心足生態協會、台灣石虎保育協會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0x8GmzfnxNanFC8zjEFLbTqAJzreBQzzC5VBNXAhvWy7p2tUnEd5H54a1puUxgdo5l"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-12-30",
+          "outlet": "UDN",
+          "title": "寵物放養屢造成事故保育團體：動保法修法也未重視",
+          "url": "https://udn.com/news/story/7470/9236210"
+        },
+        {
+          "date": "2025-12-30",
+          "outlet": "UDN",
+          "title": "動保法修正案今審查民團：僅8立委提案有助管理遊蕩動物",
+          "url": "https://udn.com/news/story/7470/9235767"
+        },
+        {
+          "date": "2025-12-30",
+          "outlet": "UDN",
+          "title": "動保法審查在即 野保團體公布「減緩遊蕩動物衝突」修法評分",
+          "url": "https://udn.com/news/story/7266/9234396"
+        },
+        {
+          "date": "2025-12-30",
+          "outlet": "工商",
+          "title": "動保法修法爭議！野保團體提3大評比標準批提案比例失衡",
+          "url": "https://www.ctee.com.tw/news/20251230701064-431401"
+        },
+        {
+          "date": "2025-12-30",
+          "outlet": "環資",
+          "title": "野保團體評《動保法》修法：38項提案僅一項納遊蕩動物衝突管理",
+          "url": "https://e-info.org.tw/node/242792"
+        },
+        {
+          "date": "2025-12-31",
+          "outlet": "中時",
+          "title": "寵物放養難阻絕野保團體批：等出事才開罰",
+          "url": "https://www.chinatimes.com/realtimenews/20251231001273-260405?chdtv"
+        },
+        {
+          "date": "2025-12-31",
+          "outlet": "窩窩",
+          "title": "《動保法》修法評比：遊蕩動物衝突管理遭忽視",
+          "url": "https://wuo-wuo.com/report/instantnews/2334-20251231news"
+        }
+      ]
+    },
+    {
+      "id": "25-043",
+      "date": "2025-12-23",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "定期宣導：遇疑似動保、野保事件應蒐證並交付警方",
+      "topics": [
+        "野生動物保育",
+        "動物福利"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0Z99N6hk5mTAiEuQfNDF2UCwAqxDnQ2og73szMgw213Ez3kYtmGzQhnRCcvsqHeQKl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-042",
+      "date": "2025-12-12",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "感謝警政署正面回應、農業部協助；宣導 2026 起貓須植晶片登記",
+      "topics": [
+        "動物福利"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02bWCi3q35SHrwoZkNvaZBwv2Yr2bHPHBu4ZyXguuDcTzS84B7pHN1aJJnaF5pbTEYl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-041",
+      "date": "2025-12-03",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "立法院外記者會：動保法修法要完整、遊蕩動物衝突要面對",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "台灣蠻野心足生態協會、臺灣爬行類動物保育協會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0kWSsXSicB4xvsMQffewhaCxcUMwgZmHYkQLNXLTfSeehvyfV6QnyFEHFTDSk7GWNl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-12-03",
+          "outlet": "UDN",
+          "title": "立院今審動保法修法草案民團呼籲：遊蕩動物治理失衡應有解方",
+          "url": "https://udn.com/news/story/7470/9178601"
+        },
+        {
+          "date": "2025-12-03",
+          "outlet": "中時",
+          "title": "《動保法》搶救石虎！野保團體：迴避遊蕩動物問題形同虛設",
+          "url": "https://www.chinatimes.com/realtimenews/20251203002666-260405?chdtv"
+        },
+        {
+          "date": "2025-12-03",
+          "outlet": "自由",
+          "title": "遊蕩動物治理失衡民團籲「生態熱區保護」納動保法",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5265979"
+        },
+        {
+          "date": "2025-12-08",
+          "outlet": "窩窩",
+          "title": "遊蕩動物治理失衡野團提三大修法訴求促完整檢討",
+          "url": "https://wuo-wuo.com/report/instantnews/2325-20251208-01news"
+        }
+      ]
+    },
+    {
+      "id": "25-040",
+      "date": "2025-12-01",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聯合新聞稿：大棟派出所「貓滅蛇」迷思",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "共同主辦",
+      "participants": null,
+      "partners": "臺灣爬行類動物保育協會",
+      "location": "",
+      "result": "2025-12-11 警政署正面回應",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0BVtE9EpX5tjY8gjbjoLPYXhXfMZxmfFFvJQVbmNcv926Ec4AT7kDCW3nUE3dMxogl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-12-01",
+          "outlet": "CTWANT",
+          "title": "山區派出所「餵野貓滅蛇」挨批野保團體嘆：社會對蛇有深刻誤解",
+          "url": "https://www.ctwant.com/article/460094/"
+        },
+        {
+          "date": "2025-12-01",
+          "outlet": "UDN",
+          "title": "大棟派出所「貓滅蛇」惹議野保團體：防蛇不是將非原生寵物放到野外",
+          "url": "https://udn.com/news/story/7470/9173918"
+        },
+        {
+          "date": "2025-12-01",
+          "outlet": "工商",
+          "title": "派出所養貓成「滅蛇英雄」？野保團體：凸顯遊蕩動物問題",
+          "url": "https://www.ctee.com.tw/news/20251201700970-431401"
+        },
+        {
+          "date": "2025-12-01",
+          "outlet": "窩窩",
+          "title": "「貓的報恩」卻殺原生蛇警政署：友善餵養難管",
+          "url": "https://wuo-wuo.com/report/instantnews/2323-20251201news"
+        }
+      ]
+    },
+    {
+      "id": "25-039",
+      "date": "2025-11-29",
+      "type": "其他",
+      "category": "其他",
+      "title": "《大自然》雜誌第 147 期刊登《正視遊蕩犬貓帶來的生態浩劫》",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "中華民國自然生態保育協會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02SELqjgy3DXNWpVzg8XWSJKb5nvhWZvSjGbibc3VA9dCzwcMgBjpQbbpVk5LzHsunl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-038",
+      "date": "2025-11-28",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "支持委員質詢：生態熱區分類應科學、動態更新",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1BaXyyx2Ho/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-037",
+      "date": "2025-11-20",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "推廣友善石虎標章農產品",
+      "topics": [
+        "野生動物保育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/17muAS1xxA/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-036",
+      "date": "2025-11-17",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "太報專題：浪犬困境（棄養、亂餵、絕育後去哪）",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [],
+      "reports": [
+        {
+          "date": "2025-11-17",
+          "outlet": "太報",
+          "title": "【浪犬困境2之2】棄養、亂餵「浪犬抓不完」 絕育後去哪？法規管不到",
+          "url": "https://www.taisounds.com/news/content/91/223915"
+        }
+      ]
+    },
+    {
+      "id": "25-035",
+      "date": "2025-11-01",
+      "type": "遊行",
+      "category": "實體活動",
+      "title": "參與「為氣候而走」遊行",
+      "topics": [
+        "生物多樣性政策",
+        "其他"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "",
+      "location": "台北市政府東門廣場",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1Do2P842vi/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-034",
+      "date": "2025-10-31",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "防疫的關鍵在山林與社區之間（豬瘟、One Health）",
+      "topics": [
+        "防疫"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1DRdQxJkVf/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-033",
+      "date": "2025-10-25",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "大安森林公園生態博覽會 EcoFair 擺攤",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "",
+      "location": "大安森林公園",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1AhSTTjrUN/"
+        },
+        {
+          "url": "https://2025ecofair.figma.site/stall"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-032",
+      "date": "2025-10-22",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "支持委員質詢：沙崙園區開發須確保草鴞、環頸雉棲地",
+      "topics": [
+        "野生動物保育",
+        "生物多樣性政策"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1C3JtG76hU/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-031",
+      "date": "2025-10-16",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "回應鹿港遊戲場沙坑新聞：固定餵食與蓄意放狗使誘捕失敗",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1Cygev95Uc/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-030",
+      "date": "2025-10-15",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "教育部國教署回函：教材將增納家犬貓管理與野外遊蕩影響（回覆 2024 遊行課綱訴求陳情）",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1ACvRBFpmj/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-029",
+      "date": "2025-10-03",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "生物多樣性保育專題講座：正視生態浩劫——遊蕩犬貓的系統性問題",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "台灣蝴蝶保育學會（主辦）",
+      "location": "蝶會會館（臺北市大同區）＋線上同步",
+      "result": "",
+      "links": [
+        {
+          "url": "https://butterfly.org.tw/2025/09/26/2025-10-03%e7%94%9f%e7%89%a9%e5%a4%9a%e6%a8%a3%e6%80%a7%e4%bf%9d%e8%82%b2%e5%b0%88%e9%a1%8c%e8%ac%9b%e5%ba%a7%ef%bc%9a%e6%ad%a3%e8%a6%96%e7%94%9f%e6%85%8b%e6%b5%a9%e5%8a%ab-%e9%81%8a/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-028",
+      "date": "2025-09-26",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "回應餵食團體農業部前抗議，莫讓缺乏理性的愛造成更多生命傷亡",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1AHKhyrCkC/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-09-26",
+          "outlet": "UDN",
+          "title": "抗議禁餵遊蕩犬 動保人士：反增添人犬衝突",
+          "url": "https://udn.com/news/story/7470/9032708"
+        },
+        {
+          "date": "2025-09-26",
+          "outlet": "環資",
+          "title": "動保團體農業部前抗議喊「餵食無罪」 野保團體︰政策應回歸科學和事實",
+          "url": "https://e-info.org.tw/node/242223"
+        },
+        {
+          "date": "2025-09-26",
+          "outlet": "自由",
+          "title": "動團抗議禁止餵養提案控訴會餓死流浪貓狗",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5192056"
+        },
+        {
+          "date": "2025-09-27",
+          "outlet": "窩窩",
+          "title": "200人農業部抗議禁餵遊蕩犬要求承諾不修法",
+          "url": "https://wuo-wuo.com/report/instantnews/2294-20250927news"
+        }
+      ]
+    },
+    {
+      "id": "25-026",
+      "date": "2025-09-22",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聯合聲明：反對毀林建收容所（連署逾 3,000 人，彙整陳情送中央）",
+      "topics": [
+        "野生動物保育",
+        "收容體系"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "AnT X Marine、台大自然保育社、台灣媽祖魚保育聯盟、台灣猛禽研究會、水雉生態教育園區等",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1HJ6MW9PPQ/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-09-22",
+          "outlet": "環資",
+          "title": "【行動參與】響應 「反對毀林建收容」聯合聲明",
+          "url": "https://e-info.org.tw/node/242187"
+        },
+        {
+          "date": "2025-09-23",
+          "outlet": "Newtalk",
+          "title": "遊蕩犬屢咬死野生動物政府擬「國有林地」建收容所！保育團體連署反對：恐加劇生態危機",
+          "url": "https://newtalk.tw/news/view/2025-09-23/995056"
+        },
+        {
+          "date": "2025-09-24",
+          "outlet": "窩窩",
+          "title": "野團連署反林地建收容所農業部：收容地點尚在盤整",
+          "url": "https://wuo-wuo.com/report/instantnews/2290-20250924news"
+        }
+      ]
+    },
+    {
+      "id": "25-025",
+      "date": "2025-09-17",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "感謝陳培瑜委員為生態發聲（國家公園、濕地保育資源）",
+      "topics": [
+        "生物多樣性政策"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1BhXS8B4f9/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-024",
+      "date": "2025-09-17",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "環境資訊中心：禁餵、餵食者須負飼主責任——為何堅持提案",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://e-info.org.tw/node/242151"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-09-17",
+          "outlet": "環資",
+          "title": "禁餵遊蕩犬貓、餵食者須負飼主責任——為何他們在一片爭議聲中堅持提案？",
+          "url": "https://e-info.org.tw/node/242151"
+        }
+      ]
+    },
+    {
+      "id": "25-023",
+      "date": "2025-09-11",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "聯合報報導：農業部擬林地蓋遊蕩犬衛星收容所，理事長李宗宸受訪",
+      "topics": [
+        "野生動物保育",
+        "收容體系"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1ALi5rT43g/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-09-11",
+          "outlet": "UDN",
+          "title": "農業部擬林地蓋遊蕩犬衛星收容所 動團痛批倒行逆施",
+          "url": "https://udn.com/news/story/7266/8997435"
+        }
+      ]
+    },
+    {
+      "id": "25-022",
+      "date": "2025-09-10",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "立法院記者會：遊蕩犬攻擊頻傳（梅花鹿、游泳翁事件），籲清零、禁餵、不回置、落實人道處理",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "共同主辦",
+      "participants": null,
+      "partners": "張雅琳立委；台灣蠻野心足生態協會、高雄市馬頭山自然人文協會、台灣石虎保育協會、台灣野生動物救傷與保育學會、野灣野生動物保育協會、挺挺動物應援團、台灣生態學會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/17YaXd8Pwz/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-09-10",
+          "outlet": "CNA",
+          "title": "遊蕩犬隻攻擊層出不窮立委民團籲政府源頭管理",
+          "url": "https://www.cna.com.tw/news/aipl/202509100258.aspx"
+        },
+        {
+          "date": "2025-09-10",
+          "outlet": "UDN",
+          "title": "游泳翁、梅花鹿之死…遊蕩犬攻擊頻傳民團籲農業部檢討、源頭強化管理",
+          "url": "https://udn.com/news/story/7470/8995932"
+        },
+        {
+          "date": "2025-09-10",
+          "outlet": "農傳媒",
+          "title": "不讓馬頭山梅花鹿慘案重演野保團體倡遊蕩犬清零農業部督導收容單位落實人道措施",
+          "url": "https://www.agriharvest.tw/archives/128802/"
+        },
+        {
+          "date": "2025-09-11",
+          "outlet": "窩窩",
+          "title": "生態公安雙危機民團聯合籲禁餵、勿回置遊蕩犬",
+          "url": "https://wuo-wuo.com/report/instantnews/2285-20250911news-01"
+        },
+        {
+          "date": "2025-09-11",
+          "outlet": "窩窩",
+          "title": "回應放任貓狗遊蕩動保司：現無全面禁餵規劃",
+          "url": "https://wuo-wuo.com/report/instantnews/2286-20250911news-02"
+        }
+      ]
+    },
+    {
+      "id": "25-021",
+      "date": "2025-09-01",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "窩窩報導：「零安樂死」當政績？聯盟受訪談人道安樂",
+      "topics": [
+        "收容體系",
+        "動物福利"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1Bf2xzXJX1/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-09-03",
+          "outlet": "窩窩",
+          "title": "「零安樂死」當政績？動保專家：宛如國王新衣",
+          "url": "https://wuo-wuo.com/report/instantnews/2280-20250903news"
+        }
+      ]
+    },
+    {
+      "id": "25-020",
+      "date": "2025-08-29",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "窩窩訪問：新埔狗園收容爆量風險",
+      "topics": [
+        "收容體系"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1ASVP2vgA8/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-08-29",
+          "outlet": "窩窩",
+          "title": "新埔狗園3：收容爆量風險仍存動物去處引分歧",
+          "url": "https://wuo-wuo.com/report/instantnews/2278-20250829news-02"
+        }
+      ]
+    },
+    {
+      "id": "25-019",
+      "date": "2025-08-28",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "呼籲動保司徹查全台私人動物收容機構",
+      "topics": [
+        "收容體系"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1D7w4oRVeH/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-018",
+      "date": "2025-08-25",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：新竹狗園悲劇，看見收容體系困境（收容爆量與人道安樂）",
+      "topics": [
+        "收容體系",
+        "動物福利"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1BcWuc3AUs/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-017",
+      "date": "2025-08-18",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：反對 TNR 入法",
+      "topics": [
+        "遊蕩動物管理",
+        "動保法"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1C2FGEH4va/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-016",
+      "date": "2025-08-12",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：新竹狗園事件，再次印證制度漏洞",
+      "topics": [
+        "收容體系",
+        "動物福利"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/188upZ2UAm/"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-08-13",
+          "outlet": "關鍵評論",
+          "title": "新竹狗園爆嚴重虐犬：十餘隻狗餓死剩白骨，動保團體批制度縱容悲劇",
+          "url": "https://www.thenewslens.com/article/257183"
+        }
+      ]
+    },
+    {
+      "id": "25-014",
+      "date": "2025-06-16",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "定期宣導：人道安樂作為醫療選擇",
+      "topics": [
+        "收容體系",
+        "動物福利"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1D8iCPfdTv/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-013",
+      "date": "2025-06-12",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "定期宣導：禁餵流浪犬貓是國際趨勢（日本西表山貓經驗）",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1DXMcDZLy1/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-012",
+      "date": "2025-05-29",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "支持挺挺動物應援團《適得其所》展覽",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "挺挺動物應援團",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1FG1g3fA7A/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-011",
+      "date": "2025-05-27",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：放養與無責任餵食也是公共衛生問題（貓室內飼養豁免疫苗）",
+      "topics": [
+        "遊蕩動物管理",
+        "防疫"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1KZFk7Ca84/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-010",
+      "date": "2025-05-17",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：禁餵政策被聽見（林保署研擬森林法修法，國有林區全面禁餵）",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "2025-05-16 林業保育署長於人熊衝突記者會表態，將研擬《森林法》修法明定國有林區全面禁餵",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/17smbqPpNm/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-045",
+      "date": "2025-05-08",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "臺大藝術季 NTUArtFest 互動市集擺攤",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "台大第一活動中心",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid07dsYqDx9aysMAMf71P6PRh8oAax16gABXCCdcPycJLyXekmdi6D6YjxxB8sCAKfTl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-009",
+      "date": "2025-05-03",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "整理立法院《動保法》答詢中關心野生動物的立委發言",
+      "topics": [
+        "動保法"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1Fy4PGFT5J/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-008",
+      "date": "2025-05-03",
+      "end_date": "2025-05-04",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "師大生命科學展擺攤",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "",
+      "location": "台師大公館校區",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/19o5E7mRca/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-007",
+      "date": "2025-05-02",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "防鳥膠無法可管（環境資訊中心報導）",
+      "topics": [
+        "野生動物保育"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02nF7fpjn3HQnjV1Uxi5QYTLEfnLxE6wNQfKoZtZLecc732WRTUeo2ch9HiXygq7bol"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-05-02",
+          "outlet": "環資",
+          "title": "【防鳥變傷鳥？】林保署：防鳥膠無法可管只能「善意提醒」 廠商瑪克斯稱已從電商下架",
+          "url": "https://e-info.org.tw/node/241203"
+        }
+      ]
+    },
+    {
+      "id": "25-006",
+      "date": "2025-05-02",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：反對民眾黨《動保法》「收容長照」提案",
+      "topics": [
+        "動保法",
+        "收容體系"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1B8H7Us3t7/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-005",
+      "date": "2025-04-26",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "定期宣導：遇疑似動保、野保事件應蒐證並交付警方",
+      "topics": [
+        "野生動物保育",
+        "動物福利"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/19yuqs2cir/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-004",
+      "date": "2025-03-22",
+      "end_date": "2025-03-23",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "鷹揚八卦賞鷹活動 生態市集擺攤",
+      "topics": [
+        "推廣教育"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "彰化縣野鳥學會",
+      "location": "彰化縣文德國小",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1FSD1ZQz4W/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-003",
+      "date": "2025-02-24",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "加入連署：支持合理的農地光電政策",
+      "topics": [
+        "生物多樣性政策"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/16zppVXnrU/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "25-002",
+      "date": "2025-01-21",
+      "type": "受訪",
+      "category": "議題宣導",
+      "title": "2024 年全國遊蕩犬推估逾 14 萬隻：野保團體指動物受攻擊情況惡化",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "受訪",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02qEyhFPKFFMXPA3avAM3dyPaZWh7wsZ4G1gjfD86zBcZTzuicxEDy6yoWnP8PqWPZl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-01-21",
+          "outlet": "環資",
+          "title": "2024年全國遊蕩犬推估逾14萬隻農業部︰數量反轉向下野保團體︰動物受攻擊情況惡化",
+          "url": "https://e-info.org.tw/node/240636"
+        }
+      ]
+    },
+    {
+      "id": "25-001",
+      "date": "2025-01-20",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聯合聲明：呼籲審慎面對保育預算刪減",
+      "topics": [
+        "野生動物保育",
+        "生物多樣性政策"
+      ],
+      "role": "共同主辦",
+      "participants": null,
+      "partners": "台灣兩棲類動物保育協會、台灣河溪網協會、台灣猛禽研究會、臺灣蜂類保育協會、臺灣蜻蜓學會、地球公民基金會、台灣石虎保育協會",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/share/p/1HEXMXvx2D/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "24-007",
+      "date": "2024-11-10",
+      "type": "遊行",
+      "category": "實體活動",
+      "title": "2024 為野生動物而走大遊行",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "立法院濟南路",
+      "result": "農業部動物保護司、分屬兩黨團的四位立法委員到場接受訴求書。\n\n11/13 六位委員在質詢農業部長時特別提及聯盟三點訴求 https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0hGFnLfmDLnPCVjXfUMnctZd4FE67A3WwdUofDf4bekrPyVYkbYHNu8FAzEFwmwodl\n\n【聯盟遊行後聲明】https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0rPAGhRaqGqDXne7nxWdVAa42qf8tbqVBKVhpLCkbueizhhBzZ19qciqo5rPnvCoRl",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid05caf8o1JMfm5RWXNwhaQohy77xqAdzAXHujrC9vkLXQqehdMfBMoR1o3k6YP4DaNl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2024-10-16",
+          "outlet": "泛科學",
+          "title": "【思想實驗室】野生動物能和寵物共存嗎？ft.挺挺動物應援團",
+          "url": "https://www.youtube.com/live/ycHvS3hbhRA"
+        },
+        {
+          "date": "2024-10-24",
+          "outlet": "教育電台",
+          "title": "歐妮愛生活｜動物方程式：2024第二屆《為野生動物而走》遊行活動",
+          "url": "https://www.facebook.com/supportingteam/posts/pfbid0HSrggMm4ES6NCo5pi2ZyqDqmss8X2qZZGj6VXXdT47CupN4EcZyEYbPDrrSr8TMyl"
+        },
+        {
+          "date": "2024-10-28",
+          "outlet": "來羽林聊天",
+          "title": "EP.6 狗狗捕捉保育類動物讓人心碎/做遊蕩犬隻調查要先學會帶動唱？/野外調查最貴防身器材 ft.黑貓 遊蕩犬隻調查員",
+          "url": "https://player.soundon.fm/p/23b36aa4-70f0-43c0-b9ee-59931343b013/episodes/c0571089-37cc-4dbc-9fc1-d84f60e4bfeb"
+        },
+        {
+          "date": "2024-10-31",
+          "outlet": "來羽林聊天",
+          "title": "EP.7 最會生的山羌滅團了？/好死不如賴活著？/犬貓有家不遊蕩 ft. 黑貓 遊蕩犬隻調查員",
+          "url": "https://player.soundon.fm/p/23b36aa4-70f0-43c0-b9ee-59931343b013/episodes/f7233124-fece-4dae-a2f8-46c5e39f6c05"
+        },
+        {
+          "date": "2024-11-02",
+          "outlet": "科學人",
+          "title": "EP42｜水鹿和黑熊，誰比較大隻！野生動物遇到流浪動物，會發生什麼事？｜【科學職人堂】顏士清",
+          "url": "https://youtu.be/hNfef8KXKSc"
+        },
+        {
+          "date": "2024-11-04",
+          "outlet": "來羽林聊天",
+          "title": "EP.8 延畢了就來辦個遊行吧！/別在網路筆戰了，出來遊行吧！/11月10日為野生動物而走 ft. 李宗宸",
+          "url": "https://player.soundon.fm/p/23b36aa4-70f0-43c0-b9ee-59931343b013/episodes/5303927e-940f-49d7-9eb1-5ea32492e9c1"
+        },
+        {
+          "date": "2024-11-04",
+          "outlet": "松松",
+          "title": "E80《專訪》為野生動物而走第二屆 — 過了一年，野生動物保護有什麼改變 ft.總召奕達、共同發起人博鈞",
+          "url": "https://solink.soundon.fm/episode/9d0fc810-5c09-4ecf-a793-2779f6028f80"
+        },
+        {
+          "date": "2024-11-04",
+          "outlet": "窩窩",
+          "title": "完整版｜窩窩人物專訪｜為野生動物而走的那群人",
+          "url": "https://youtu.be/tYOmu0olcYA"
+        },
+        {
+          "date": "2024-11-05",
+          "outlet": "IC之音",
+          "title": "《島嶼共聲．傾聽台灣》「為野生動物而走」遊行，為野生動物保育與伴侶動物福祉發聲",
+          "url": "https://podcasts.apple.com/tw/podcast/%E7%82%BA%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E8%80%8C%E8%B5%B0-%E9%81%8A%E8%A1%8C-%E7%82%BA%E9%87%8E%E7%94%9F%E5%8B%95%E7%89%A9%E4%BF%9D%E8%82%B2%E8%88%87%E4%BC%B4%E4%BE%B6%E5%8B%95%E7%89%A9%E7%A6%8F%E7%A5%89%E7%99%BC%E8%81%B2/id1526430359?i=1000675833042"
+        },
+        {
+          "date": "2024-11-05",
+          "outlet": "張雅琳",
+          "title": "張雅琳直播｜活一天是一天的野生動物生存大挑戰！",
+          "url": "https://www.youtube.com/live/8VbUNoT6kj4"
+        },
+        {
+          "date": "2024-11-06",
+          "outlet": "TaipeiTimes",
+          "title": "Wildlife conservation demands being addressed: ministry",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2024/11/06/2003826489"
+        },
+        {
+          "date": "2024-11-06",
+          "outlet": "康Sir",
+          "title": "【康Sir呷土豆66】2024為野生動物而走走什麼？ ft. 總召奕達&組長岱芳",
+          "url": "https://solink.soundon.fm/episode/d4381b4e-ae4c-4853-a076-c011876c6b7a"
+        },
+        {
+          "date": "2024-11-06",
+          "outlet": "科學人",
+          "title": "EP43｜眼鏡蛇也吃路邊的白飯！為什麼不該定點餵食遊蕩犬貓？｜【科學職人堂】顏士清",
+          "url": "https://youtu.be/HgZO-zqrpYo"
+        },
+        {
+          "date": "2024-11-08",
+          "outlet": "環資",
+          "title": "遺體的無聲控訴——台大野生動物標本展 展出一個又一個「死前一刻」的故事",
+          "url": "https://e-info.org.tw/node/240225"
+        },
+        {
+          "date": "2024-11-08",
+          "outlet": "環資",
+          "title": "浪浪化身輔助工作犬 有家不遊蕩！ 心輔犬培訓團隊聲援「為野生動物而走」 遊行",
+          "url": "https://e-info.org.tw/node/240231"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "CNA",
+          "title": "動保籲莫以浪犬代罪野動問題 野保盼落實飼主責任",
+          "url": "https://www.cna.com.tw/news/ahel/202411100102.aspx"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "FocusTaiwan",
+          "title": "Thousands march in Taipei for better wildlife conservation",
+          "url": "https://focustaiwan.tw/society/202411100011"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "PTS",
+          "title": "「為野生動物而走」遊行 籲政府精進遊蕩犬貓管理",
+          "url": "https://news.pts.org.tw/article/723507"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "TaiwanPlus",
+          "title": "March To Improve Stray Animal Management",
+          "url": "https://www.taiwanplus.com/news/taiwan-news/animals/241110016/march-to-improve-stray-animal-management"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "中時",
+          "title": "千人上街為野生動物而走 喊話政府有效管理遊蕩犬貓",
+          "url": "https://www.chinatimes.com/realtimenews/20241110002240-260405"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "大紀元",
+          "title": "野保團體遊行 籲落實飼主責任",
+          "url": "https://www.epochtimes.com/b5/24/11/10/n14368112.htm"
+        },
+        {
+          "date": "2024-11-10",
+          "outlet": "醒報",
+          "title": "為野生動物而走 籲管理流浪犬貓",
+          "url": "https://anntw.com/articles/20241110-wWqQ"
+        },
+        {
+          "date": "2024-11-11",
+          "outlet": "TaipeiTimes",
+          "title": "Wild animal protection march held in Taipei",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2024/11/11/2003826719"
+        },
+        {
+          "date": "2024-11-11",
+          "outlet": "TaiwanNews",
+          "title": "Walk for Wildlife' draws large turnout in Taipei",
+          "url": "https://www.taiwannews.com.tw/news/5968767"
+        },
+        {
+          "date": "2024-11-11",
+          "outlet": "窩窩",
+          "title": "再度「為野生動物而走」，千人持續呼籲政府重視遊蕩犬貓問題",
+          "url": "https://wuo-wuo.com/report/instantnews/2109-2024walkforwildlife"
+        },
+        {
+          "date": "2024-11-12",
+          "outlet": "PeoPo",
+          "title": "沒有走私，沒有傷害－2024為野生動物而走",
+          "url": "https://www.peopo.org/news/704647"
+        },
+        {
+          "date": "2024-11-12",
+          "outlet": "環資",
+          "title": "犬貓是否列課綱外來入侵種？ 動保司、林保署、教育部這麼說",
+          "url": "https://e-info.org.tw/node/240249"
+        },
+        {
+          "date": "2024-11-12",
+          "outlet": "聯合報",
+          "title": "2千人為野生動物而走...呼籲政府正視遊蕩犬貓問題",
+          "url": "https://ubrand.udn.com/ubrand/story/123659/8351670"
+        },
+        {
+          "date": "2025-02-16",
+          "outlet": "NewBloom",
+          "title": "November March Calls for Strengthening of Stray Animal Policy",
+          "url": "https://newbloommag.net/2025/02/16/stray-animal-march/"
+        }
+      ]
+    },
+    {
+      "id": "24-008",
+      "date": "2024-11-08",
+      "type": "記者會",
+      "category": "政策倡議",
+      "title": "2024 遊行行前記者會：說明三大訴求",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育",
+        "推廣教育"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "立法院",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.cna.com.tw/news/ahel/202411080060.aspx"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2024-11-08",
+          "outlet": "CNA",
+          "title": "2024為野生動物而走遊行 11/10立院旁登場提3訴求",
+          "url": "https://www.cna.com.tw/news/ahel/202411080060.aspx"
+        },
+        {
+          "date": "2024-11-08",
+          "outlet": "FocusTaiwan",
+          "title": "March for Taiwan's wildlife conservation to be held in Taipei",
+          "url": "https://focustaiwan.tw/society/202411080014"
+        },
+        {
+          "date": "2024-11-08",
+          "outlet": "TaiwanNews",
+          "title": "Taiwan Wildlife Parade set for Sunday",
+          "url": "https://www.taiwannews.com.tw/news/5967619"
+        },
+        {
+          "date": "2024-11-08",
+          "outlet": "工商",
+          "title": "野保大遊行將登場！疾呼禁餵遊蕩動物 籲釐清飼主定義",
+          "url": "https://www.ctee.com.tw/news/20241108700926-431401"
+        },
+        {
+          "date": "2024-11-09",
+          "outlet": "TaipeiTimes",
+          "title": "Taipei march to protect ecosystem",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2024/11/09/2003826625"
+        }
+      ]
+    },
+    {
+      "id": "24-006",
+      "date": "2024-11-05",
+      "type": "宣導貼文",
+      "category": "議題宣導",
+      "title": "由總決算審核報告看遊盪犬管理預算，友善動物保護計畫 8 億經費評論",
+      "topics": [
+        "遊蕩動物管理"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02kuU4eeAHDJpD3ejHFmu64iYCqiH6b6e6tE1sBuEf3KqEMiLfkW8TSDALaSMFNcMhl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "24-005",
+      "date": "2024-10-24",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "悅讀分享會「為野生動而走：衝突由何而生？共識如何凝聚？」座談",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "立法委員洪申翰",
+      "location": "思享森林咖啡共享空間",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02t3GJ6YrLoqLyt1q43KXr1HhPqHXRNiSzcsvgZxixpWnmE1iwdcMMTiVKTwhYFJCal"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "24-004",
+      "date": "2024-10-05",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "臺北自然生態保育活動「淺山生態-動物大冒險」擺攤",
+      "topics": [
+        "野生動物保育",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "士林官邸",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid0c11jQDH8YavNJ7PvfMnuKWACXHnWJen44cg8gV7RQxjpziFWAyZP3dAAFztSd3W6l"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "24-003",
+      "date": "2024-07-19",
+      "end_date": "2024-07-21",
+      "type": "擺攤",
+      "category": "實體活動",
+      "title": "雜學校 2024 國際教育創新博覽會【保育領路 願生命適得其所】擺攤",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "參與",
+      "participants": null,
+      "partners": "",
+      "location": "圓山花博爭豔館",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid034sfBKTxSogddvH8eDmJnAXjZYQLxsAbsr9gz8TBzjjZ58dGBoP88fz7FwgyV49Y5l"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2024-07-19",
+          "outlet": "CNA",
+          "title": "「保育領路」特展 聚焦遊蕩犬貓與野生動物衝突",
+          "url": "https://www.cna.com.tw/news/ahel/202407190211.aspx"
+        },
+        {
+          "date": "2024-07-19",
+          "outlet": "窩窩",
+          "title": "「適得其所」首次進駐教育展！17個保育團體於雜學校設展",
+          "url": "https://wuo-wuo.com/report/instantnews/2036-0719news"
+        }
+      ]
+    },
+    {
+      "id": "24-002",
+      "date": "2024-06-05",
+      "type": "獲獎",
+      "category": "其他",
+      "title": "在校成員獲得國立臺灣師範大學112學年度社會貢獻獎",
+      "topics": [
+        "其他"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/NTNU.Taiwan/posts/pfbid035UVnS7iYxPepHwKa47ArakskfBYUPSxfB47J88kDgxc2UaUkEXJUL9bV3nSVgtnFl"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "24-001",
+      "date": "2024-03-07",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "【瀕危草鴞受遊蕩犬侵擾攻擊致雛鳥死亡事件】保育團體共同聲明",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.twlcat.org/2024/03/3517/"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "23-001",
+      "date": "2023-10-29",
+      "type": "遊行",
+      "category": "實體活動",
+      "title": "2023 為野生動物而走",
+      "topics": [
+        "遊蕩動物管理",
+        "野生動物保育"
+      ],
+      "role": "",
+      "participants": 4000,
+      "partners": "",
+      "location": "立法院濟南路",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02ydWUD327JAa5EUdSE67eLQzJQjPZPwrM1SPxuuTX1vrsEtJVCdsXPpjZj3ENhLKYl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2023-10-28",
+          "outlet": "窩窩",
+          "title": "為野生動物而走立院遊行明登場，籲政府正視遊蕩犬貓問題",
+          "url": "https://wuo-wuo.com/report/instantnews/1850-1028"
+        },
+        {
+          "date": "2023-10-29",
+          "outlet": "CNA",
+          "title": "為野生動物而走 籲正視遊蕩犬貓威脅",
+          "url": "https://www.cna.com.tw/news/ahel/202310290174.aspx"
+        },
+        {
+          "date": "2023-10-29",
+          "outlet": "NOWnews",
+          "title": "「為野生動物而走」遊行首登場",
+          "url": "https://www.nownews.com/news/6290439"
+        },
+        {
+          "date": "2023-10-29",
+          "outlet": "中時",
+          "title": "浪浪攻擊事件近年暴增 首屆為野生動物而走遊行登場",
+          "url": "https://www.chinatimes.com/realtimenews/20231029002117-260405"
+        },
+        {
+          "date": "2023-10-29",
+          "outlet": "自由",
+          "title": "野生動物遭犬貓攻擊10年增3倍 千人遊行「為野生動物而走」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/4473592"
+        },
+        {
+          "date": "2023-10-30",
+          "outlet": "TaipeiTimes",
+          "title": "Protesters call for controls for strays",
+          "url": "https://taipeitimes.com/News/taiwan/archives/2023/10/30/2003808434"
+        },
+        {
+          "date": "2023-10-30",
+          "outlet": "TaiwanNews",
+          "title": "4,000 people march for wildlife rights in Taipei",
+          "url": "https://www.taiwannews.com.tw/en/news/5029796"
+        },
+        {
+          "date": "2023-10-30",
+          "outlet": "我們的島",
+          "title": "【島在現場】為野生動物而走｜2023.10.29",
+          "url": "https://ourisland.pts.org.tw/content/10438"
+        },
+        {
+          "date": "2023-11-02",
+          "outlet": "環資",
+          "title": "從一個人到一場遊行 「第一屆為野生動物而走」：專訪學生素人發起人李宗宸",
+          "url": "https://e-info.org.tw/node/237850"
+        },
+        {
+          "date": "2023-11-07",
+          "outlet": "NewBloom",
+          "title": "4,000 Demonstrate in Late October Against Issue of Strays Killing Wild Animals",
+          "url": "https://newbloommag.net/2023/11/07/stray-demo/"
+        },
+        {
+          "date": "2023-11-13",
+          "outlet": "端",
+          "title": "「我關心的生命，被你關心的傷害」：一場遊行，能否開啟台灣野動保對話？",
+          "url": "https://theinitium.com/article/20231113-taiwan-walk-for-wildlife"
+        }
+      ]
+    }
+  ],
+  "hidden": [
+    {
+      "period": "2026-H2",
+      "category": "政策遊說",
+      "type": "政策遊說",
+      "events": 17,
+      "reports": 0
+    },
+    {
+      "period": "2026-H1",
+      "category": "政策遊說",
+      "type": "政策遊說",
+      "events": 4,
+      "reports": 0
+    },
+    {
+      "period": "2025-H2",
+      "category": "政策遊說",
+      "type": "政策遊說",
+      "events": 18,
+      "reports": 0
+    },
+    {
+      "period": "2025-H1",
+      "category": "政策遊說",
+      "type": "政策遊說",
+      "events": 12,
+      "reports": 0
+    }
+  ]
+}
