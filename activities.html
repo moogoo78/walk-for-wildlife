@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>行動記錄 - 為野生動物而走聯盟</title>
+    <meta name="description" content="為野生動物而走聯盟歷年行動記錄：記者會、政策遊說、演講、擺攤與媒體報導紀錄。">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        body {
+            font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+            text-autospace: normal;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+        }
+        .navbar {
+            background: #2c5530;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .nav-logo {
+            color: #fff;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 15px 0;
+        }
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 5px;
+        }
+        .nav-menu a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            transition: background 0.3s;
+        }
+        .nav-menu a:hover, .nav-menu a.active { background: #4a7c59; }
+        .nav-menu .dropdown { position: relative; }
+        .nav-menu .dropdown > a::after { content: ' ▾'; font-size: 0.8em; }
+        .nav-menu .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #2c5530;
+            min-width: 150px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        .nav-menu .dropdown:hover .dropdown-menu { display: block; }
+        .nav-menu .dropdown-menu a { padding: 12px 20px; border-top: 1px solid #4a7c59; }
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+        }
+        .nav-toggle span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background: #fff;
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+        @media (max-width: 768px) {
+            .nav-toggle { display: block; }
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #2c5530;
+                flex-direction: column;
+                gap: 0;
+            }
+            .nav-menu.active { display: flex; }
+            .nav-menu a {
+                padding: 15px 20px;
+                border-top: 1px solid #4a7c59;
+            }
+            .nav-container { position: relative; }
+            .nav-menu .dropdown-menu { position: static; box-shadow: none; min-width: auto; }
+            .nav-menu .dropdown-menu a { padding-left: 40px; }
+            .nav-menu .dropdown.open .dropdown-menu { display: block; }
+        }
+        .page-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            background: #fff;
+            min-height: calc(100vh - 60px);
+        }
+        .page-title {
+            text-align: center;
+            color: #2c5530;
+            font-size: 2em;
+            margin-bottom: 40px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #4a7c59;
+        }
+        .as-of { color: #888; font-size: 0.75rem; font-weight: normal; margin-left: auto; }
+        .as-of time { font-family: var(--mono); }
+        .stats {
+            background: #f8faf8;
+            border: 1px solid #dfe9df;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 30px;
+        }
+        .stats h2 { color: #2c5530; font-size: 1.15em; margin-bottom: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+        .stats-summary { font-size: 0.9em; color: #555; margin-bottom: 14px; }
+        .stats-summary strong { font-size: 1.15em; color: #2c5530; }
+        /* 行動帳本：比例長條＋各大類一列（色條對應長條分段），不用卡片 */
+        .share-bar { display: flex; gap: 2px; height: 10px; border-radius: 5px; overflow: hidden; margin: 0 0 20px; }
+        .share-bar span { background: var(--c); min-width: 2px; }
+        .ledger { display: grid; grid-template-columns: 1fr; gap: 16px 36px; }
+        @media (min-width: 640px) { .ledger { grid-template-columns: 1fr 1fr; } }
+        .ledger-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-left: 12px;
+            border-left: 4px solid var(--c);
+        }
+        .ledger-num {
+            flex: 0 0 auto;
+            width: 1.6em;
+            margin-right: 8px;
+            font-size: 2.1rem;
+            font-weight: 700;
+            line-height: 1;
+            text-align: right;
+            color: #2c5530;
+            font-variant-numeric: tabular-nums;
+        }
+        .ledger-row.is-zero .ledger-num { color: #b5c4b7; }
+        .ledger-text { display: flex; flex-direction: column; min-width: 0; }
+        .ledger-name { font-size: 1.05em; font-weight: 600; color: #2c5530; }
+        .ledger-sub { font-size: 0.85em; color: #666; line-height: 1.6; }
+        .cat-other { margin-top: 18px; font-size: 0.82em; color: #888; }
+        .filter-row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+        .filter-label { flex: 0 0 3em; font-size: 0.85em; color: #888; line-height: 2.2; }
+        .filter-options { flex: 1; display: flex; flex-wrap: wrap; gap: 8px; }
+        .search-box { display: flex; gap: 8px; margin: 4px 0 14px; }
+        .search-box input {
+            flex: 1;
+            min-width: 0;
+            padding: 8px 14px;
+            border: 1px solid #c5d6c8;
+            border-radius: 20px;
+            font: inherit;
+            font-size: 0.95em;
+        }
+        .search-box input:focus { outline: none; border-color: #2c5530; box-shadow: 0 0 0 2px rgba(44,85,48,0.15); }
+        .search-box button {
+            padding: 6px 16px;
+            border: 1px solid #c5d6c8;
+            border-radius: 20px;
+            background: #fff;
+            color: #555;
+            font: inherit;
+            font-size: 0.85em;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .search-box button:hover { border-color: #2c5530; background: #2c5530; color: #fff; }
+        /* 複選提示：滑鼠移到篩選區時以 tooltip 顯示於右上角，不佔版面 */
+        .filter-area { position: relative; }
+        .filter-hint {
+            position: absolute;
+            right: 0;
+            bottom: 100%;
+            margin-bottom: 4px;
+            background: #333;
+            color: #fff;
+            font-size: 0.75rem;
+            line-height: 1.4;
+            padding: 4px 8px;
+            border-radius: 4px;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.2s;
+            z-index: 10;
+        }
+        .filter-area:hover .filter-hint, .filter-area:has(:focus-visible) .filter-hint { opacity: 1; }
+        .topic-tab {
+            padding: 6px 14px;
+            border: 1px solid #2c5530;
+            border-radius: 20px;
+            background: #fff;
+            color: #2c5530;
+            cursor: pointer;
+            font-size: 0.85em;
+            transition: all 0.3s;
+        }
+        .topic-tab:hover, .topic-tab.active { background: #2c5530; color: #fff; }
+        .list-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin: 20px 0 10px;
+        }
+        .result-count { font-size: 0.85em; color: #888; }
+        .toggle-all button {
+            background: none;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 3px 10px;
+            font-size: 0.8em;
+            color: #555;
+            cursor: pointer;
+        }
+        .toggle-all button:hover { border-color: #2c5530; color: #2c5530; }
+        .toggle-all button.active { background: #2c5530; border-color: #2c5530; color: #fff; }
+        .period-heading {
+            color: #2c5530;
+            font-size: 1.25em;
+            margin: 28px 0 6px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e3ebe3;
+        }
+        .event-item {
+            padding: 12px 20px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+        .event-item:hover { background: #f9f9f9; }
+        /* 等寬字型，日期固定 10ch；結束日期（含半形 ~）靠右，月日剛好對齊第一行 */
+        .event-date {
+            color: #888;
+            font-family: var(--mono);
+            font-size: 0.8em;
+            white-space: nowrap;
+            flex: 0 0 auto;
+            width: 10ch;
+            line-height: 2.1;
+            display: flex;
+            flex-direction: column;
+        }
+        .date-end { align-self: flex-end; line-height: 1.2; }
+        .date-end::before { content: '~'; }
+        .event-content { flex: 1; min-width: 0; }
+        .event-title { color: #333; font-weight: 500; }
+        .event-meta { font-size: 0.8em; color: #888; margin-top: 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+        .event-type { background: #dcebdf; color: #1f4524; padding: 2px 8px; border-radius: 3px; }
+        .event-topic { background: #fff; color: #3b6b47; border: 1px solid #b9d3be; padding: 1px 7px; border-radius: 3px; }
+        .event-toggle {
+            background: none;
+            border: 1px solid #c5d6c8;
+            border-radius: 3px;
+            padding: 1px 8px;
+            font: inherit;
+            color: #2c5530;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        /* 「詳細」按鈕外包一層，延伸到 ID 前的整塊空間都可點選 */
+        .toggle-zone {
+            flex: 1;
+            align-self: stretch;
+            display: flex;
+            align-items: center;
+            margin: -2px 0;
+            padding: 2px 4px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .toggle-zone:hover { background: #fff; }
+        .toggle-zone:hover .event-toggle { background: #2c5530; border-color: #2c5530; color: #fff; }
+        .event-toggle::before { content: '▸ '; }
+        .event-item.open .event-toggle::before { content: '▾ '; }
+        .event-id { margin-left: auto; font-family: var(--mono); color: #bbb; text-decoration: none; }
+        .event-id:hover { color: #2c5530; text-decoration: underline; }
+        .event-item { scroll-margin-top: 70px; }
+        .event-item:target { background: #fdf8e8; }
+        .main-link {
+            position: relative;
+            display: inline-flex;
+            vertical-align: -2px;
+            margin-left: 6px;
+            color: #4a7c59;
+        }
+        .main-link svg { width: 16px; height: 16px; }
+        .main-link:hover { color: #2c5530; }
+        .main-link::after {
+            content: attr(data-tip);
+            position: absolute;
+            left: 50%;
+            bottom: calc(100% + 6px);
+            transform: translateX(-50%);
+            background: #333;
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: normal;
+            line-height: 1.4;
+            padding: 4px 8px;
+            border-radius: 4px;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.15s;
+            z-index: 10;
+        }
+        .main-link:hover::after, .main-link:focus-visible::after { opacity: 1; }
+        .event-details { display: none; margin-top: 8px; font-size: 0.88em; color: #555; cursor: auto; }
+        .event-item.open .event-details { display: block; }
+        .event-details p { margin: 2px 0; }
+        .event-details .result { white-space: pre-line; }
+        .event-details a { color: #2c5530; text-decoration: none; }
+        .event-details a:hover { text-decoration: underline; }
+        .event-details .label { color: #888; }
+        .reports { list-style: none; margin-top: 6px; border-top: 1px dashed #ddd; padding-top: 6px; }
+        .reports li { padding: 3px 0; display: flex; gap: 10px; }
+        .report-date { color: #888; white-space: nowrap; font-family: var(--mono); font-size: 0.92em; line-height: 1.95; }
+        .report-outlet { background: #f0f7f1; padding: 0 6px; border-radius: 3px; white-space: nowrap; height: fit-content; }
+        .reports a { color: #2c5530; }
+        .hidden-block {
+            margin-top: 24px;
+            font-size: 0.8em;
+            color: #6d5a2f;
+            background: #faf6ec;
+            border-left: 3px solid #c9b37e;
+            border-radius: 4px;
+            padding: 6px 8px;
+        }
+        .hidden-block p + p { margin-top: 6px; }
+        @media (max-width: 600px) {
+            .event-item { flex-direction: column; gap: 4px; }
+            .event-date { width: auto; flex-direction: row; gap: 0 1ch; }
+            .date-end { align-self: auto; line-height: inherit; }
+            .reports li { flex-wrap: wrap; gap: 4px 8px; }
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 0.9em;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+        }
+        .social-links { margin-bottom: 15px; }
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #2c5530;
+            color: #fff;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .social-links a:hover { background: #4a7c59; }
+        .social-links svg { width: 20px; height: 20px; fill: #fff; }
+        .footer-contact {
+            margin: 20px 0;
+            line-height: 2;
+        }
+        .footer-contact p {
+            margin: 8px 0;
+            color: #666;
+        }
+        .footer-contact a {
+            color: #2c5530;
+            text-decoration: none;
+        }
+        .footer-contact a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    <!-- 媒體表（人工維護），規格見 docs/activities.md -->
+    <script type="application/json" id="outlets-data">
+{
+  "UDN": { "name": "聯合新聞網", "type": "平面/網路新聞", "aliases": ["聯合新聞網（寵物部落）"] },
+  "窩窩": { "name": "窩窩", "type": "獨立/專業媒體" },
+  "環資": { "name": "環境資訊中心", "type": "獨立/專業媒體" },
+  "自由": { "name": "自由時報", "type": "平面/網路新聞" },
+  "中時": { "name": "中時新聞網", "type": "平面/網路新聞" },
+  "工商": { "name": "工商時報", "type": "平面/網路新聞" },
+  "CNA": { "name": "中央通訊社", "type": "通訊社" },
+  "農傳媒": { "name": "農傳媒", "type": "獨立/專業媒體" },
+  "PTS": { "name": "公視新聞網", "type": "電視" },
+  "Newtalk": { "name": "NewTalk新聞", "type": "平面/網路新聞" },
+  "CTWANT": { "name": "CTWANT", "type": "平面/網路新聞" },
+  "經濟日報": { "name": "經濟日報", "type": "平面/網路新聞" },
+  "鏡報": { "name": "鏡報", "type": "平面/網路新聞" },
+  "TVBS": { "name": "TVBS", "type": "電視" },
+  "醒報": { "name": "台灣醒報", "type": "平面/網路新聞" },
+  "鏡週刊": { "name": "鏡週刊", "type": "平面/網路新聞" },
+  "關鍵評論": { "name": "關鍵評論", "type": "平面/網路新聞" },
+  "太報": { "name": "太報", "type": "平面/網路新聞" },
+  "民視": { "name": "民視新聞", "type": "電視" },
+  "東森": { "name": "東森新聞", "type": "電視" },
+  "華人今日網": { "name": "華人今日網", "type": "外文/境外媒體" },
+  "人間福報": { "name": "人間福報", "type": "平面/網路新聞" },
+  "三立": { "name": "三立新聞網", "type": "電視" },
+  "新生報": { "name": "台灣新生報", "type": "平面/網路新聞" },
+  "大紀元": { "name": "大紀元", "type": "平面/網路新聞" },
+  "大台北新聞": { "name": "大台北新聞", "type": "電視" },
+  "中嘉": { "name": "中嘉新聞", "type": "電視" },
+  "客家": { "name": "客家新聞", "type": "電視" },
+  "東周網": { "name": "東周網", "type": "外文/境外媒體" },
+  "報導者": { "name": "報導者", "type": "獨立/專業媒體" },
+  "原視": { "name": "原視新聞", "type": "電視" },
+  "Rti": { "name": "Rti 中央廣播電台", "type": "廣播" },
+  "FocusTaiwan": { "name": "Focus Taiwan", "type": "外文/境外媒體" },
+  "TaipeiTimes": { "name": "Taipei Times", "type": "外文/境外媒體" },
+  "政大大學報": { "name": "政大大學報", "type": "校園/公民媒體" },
+  "TaiwanNews": { "name": "Taiwan News", "type": "外文/境外媒體" },
+  "來羽林聊天": { "name": "來羽林聊天", "type": "Podcast/影音" },
+  "NewBloom": { "name": "New Bloom", "type": "外文/境外媒體" },
+  "科學人": { "name": "《科學人》雜誌", "type": "Podcast/影音" },
+  "NOWnews": { "name": "NOWnews今日新聞", "type": "平面/網路新聞" },
+  "我們的島": { "name": "公視《我們的島》", "type": "電視" },
+  "端": { "name": "端傳媒", "type": "獨立/專業媒體" },
+  "泛科學": { "name": "泛科學", "type": "Podcast/影音" },
+  "教育電台": { "name": "國立教育廣播電台", "type": "廣播" },
+  "松松": { "name": "就決定是你了！松松", "type": "Podcast/影音" },
+  "IC之音": { "name": "IC之音", "type": "廣播" },
+  "張雅琳": { "name": "張雅琳 Ngalim Tiunn", "type": "Podcast/影音" },
+  "康Sir": { "name": "康Sir呷土豆", "type": "Podcast/影音" },
+  "TaiwanPlus": { "name": "TaiwanPlus", "type": "外文/境外媒體" },
+  "聯合報": { "name": "聯合報", "type": "平面/網路新聞" },
+  "PeoPo": { "name": "PeoPo 公民新聞", "type": "校園/公民媒體" }
+}
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">為野生動物而走 行動聯盟</a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="event.html">2026 遊行</a></li>
+                <li><a href="news.html">訊息專區</a></li>
+                <li class="dropdown">
+                    <a href="#">關於我們</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="member.html">組織架構</a></li>
+                        <li><a href="about.html">組織章程</a></li>
+                    </ul>
+                </li>
+                <!-- <li><a href="documents.html">相關文獻</a></li> -->
+                <li><a href="join.html">加入我們</a></li>
+                <li class="dropdown">
+                    <a href="#">捐款支持</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="donate.html">捐款支持</a></li>
+                        <li><a href="donate.html#disclosure">捐款徵信</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-content">
+        <h1 class="page-title">行動記錄</h1>
+        <section class="stats" id="stats"></section>
+        <div class="filter-area">
+          <div id="filters"></div>
+          <p class="filter-hint">按住 Ctrl / ⌘ 可複選</p>
+        </div>
+
+        <div class="search-box">
+            <input type="search" id="search" placeholder="搜尋標題、合作單位、地點、媒體或報導標題…" aria-label="搜尋">
+            <button type="button" id="search-reset">清除</button>
+        </div>
+        <div class="list-bar">
+            <span class="result-count" id="result-count"></span>
+            <span class="toggle-all">
+                <button type="button" data-open="1">全部展開</button>
+                <button type="button" data-open="0" class="active">全部收合</button>
+            </span>
+        </div>
+        <div id="event-list"></div>
+        <footer>
+            <div class="social-links">
+                <a href="https://www.facebook.com/TaiwanWalkForWildlife" target="_blank" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+            </div>
+            <div class="footer-contact">
+                <p>📞 <a href="tel:0918832539">0918-832539</a></p>
+                <p>✉️ <a href="mailto:taiwanwalkforwildlife@gmail.com">taiwanwalkforwildlife@gmail.com</a></p>
+                <p>📍 臺北市文山區汀州路4段88號理學院大樓C202室</p>
+            </div>
+            <p>為野生動物而走聯盟 &copy; 2026 Taiwan Wildlife Parade</p>
+        </footer>
+    </div>
+
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+        document.querySelectorAll('.dropdown > a').forEach(function(el) {
+            el.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    this.parentElement.classList.toggle('open');
+                }
+            });
+        });
+
+        const HIDDEN_NOTE = '※部分工作如私下拜會、閉門會議，因涉及合作對象或進行中的協商，不公開細節，但同樣納入統計數字。';
+        const LINK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+        const outlets = JSON.parse(document.getElementById('outlets-data').textContent);
+        let data = { events: [], hidden: [] };
+        // 每個篩選是一個 Set，空集合代表「全部」
+        const filters = { period: new Set(), type: new Set(), topic: new Set() };
+        const opened = new Set();
+
+        function esc(s) {
+            return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+        }
+        const uniq = arr => [...new Set(arr)];
+        const periodOf = date => `${date.slice(0, 4)}-H${Number(date.slice(5, 7)) <= 6 ? 1 : 2}`;
+        const periodLabel = p => `${p.slice(0, 4)}${p.endsWith('H1') ? '上' : '下'}`;
+        const pass = (key, value) => filters[key].size === 0 || filters[key].has(value);
+        // 議題為多選標籤：任一議題符合即可
+        const passTopics = topics => filters.topic.size === 0 || topics.some(t => filters.topic.has(t));
+        const countOf = e => e.count || 1;
+        const linkAttrs = 'target="_blank" rel="noopener"';
+
+        fetch('activities.json')
+            .then(res => res.json())
+            .then(json => {
+                data = json;
+                categories = uniq(Object.values(data.type_categories));
+                renderFilters();
+                render();
+                gotoHash();
+            })
+            .catch(err => {
+                console.error('Error loading activities:', err);
+                document.getElementById('event-list').innerHTML = '<p style="text-align:center;color:#888;padding:40px;">資料載入失敗</p>';
+            });
+
+        function renderFilters() {
+            const periods = uniq([...data.events.map(e => periodOf(e.date)), ...data.hidden.map(h => h.period)]).sort().reverse();
+            const topicCount = {};
+            data.events.forEach(e => e.topics.forEach(t => topicCount[t] = (topicCount[t] || 0) + 1));
+            const topics = Object.keys(topicCount).sort((a, b) => topicCount[b] - topicCount[a]);
+            const rows = [['period', '期間', periods, periodLabel], ['type', '類別', Object.keys(data.type_categories)], ['topic', '議題', topics]];
+            const el = document.getElementById('filters');
+            el.innerHTML = rows.map(([key, label, values, fmt = v => v]) =>
+                `<div class="filter-row" data-key="${key}"><span class="filter-label">${label}</span><div class="filter-options">` +
+                `<button class="topic-tab" data-value="">全部</button>` +
+                values.map(v => `<button class="topic-tab" data-value="${esc(v)}">${esc(fmt(v))}</button>`).join('') +
+                '</div></div>'
+            ).join('');
+            el.addEventListener('click', ev => {
+                const btn = ev.target.closest('.topic-tab');
+                if (!btn) return;
+                const set = filters[btn.closest('.filter-row').dataset.key];
+                const v = btn.dataset.value;
+                if (!v) {
+                    set.clear();
+                } else if (ev.ctrlKey || ev.metaKey) {
+                    set.has(v) ? set.delete(v) : set.add(v);
+                } else {
+                    set.clear();
+                    set.add(v);
+                }
+                syncFilterButtons();
+                render();
+            });
+            syncFilterButtons();
+        }
+
+        function syncFilterButtons() {
+            document.querySelectorAll('#filters .filter-row').forEach(row => {
+                const set = filters[row.dataset.key];
+                row.querySelectorAll('.topic-tab').forEach(b =>
+                    b.classList.toggle('active', b.dataset.value ? set.has(b.dataset.value) : set.size === 0));
+            });
+        }
+
+        function render() {
+            renderStats();
+            renderEvents();
+        }
+
+        // 頂部統計只依期間篩選，數字包含不公開事件（依次數加總）
+        // 大類與類型的順序固定，取自 type_categories（excel「統計」I:J 對照表）
+        let categories = [];
+
+        function renderStats() {
+            const typeCount = Object.fromEntries(Object.keys(data.type_categories).map(t => [t, 0]));
+            data.events.filter(e => pass('period', periodOf(e.date))).forEach(e => typeCount[e.type] += countOf(e));
+            data.hidden.filter(h => pass('period', h.period)).forEach(h => typeCount[h.type] += h.events);
+            const catCount = Object.fromEntries(categories.map(c => [c, 0]));
+            Object.entries(typeCount).forEach(([t, n]) => catCount[data.type_categories[t]] += n);
+            const total = Object.values(catCount).reduce((a, b) => a + b, 0);
+            // 媒體報導依刊出日期計算
+            const reports = data.events.flatMap(e => e.reports).filter(r => pass('period', periodOf(r.date))).length
+                + data.hidden.filter(h => pass('period', h.period)).reduce((n, h) => n + h.reports, 0);
+            const typesOf = c => Object.keys(typeCount).filter(t => data.type_categories[t] === c);
+            const OTHER = '其他';
+            // 四大類色彩：深林綠、苔綠、鼠尾草綠、步道土黃；其他為灰
+            const CAT_COLORS = ['#2c5530', '#5f8f63', '#9dbb93', '#c8a564'];
+            const colorOf = c => c === OTHER ? '#cfd5cf' : CAT_COLORS[categories.filter(x => x !== OTHER).indexOf(c)] || '#cfd5cf';
+            const bar = total ? `<div class="share-bar" aria-hidden="true">${categories.filter(c => catCount[c]).map(c =>
+                `<span style="--c:${colorOf(c)};flex-grow:${catCount[c]}" title="${esc(c)} ${catCount[c]}"></span>`).join('')}</div>` : '';
+            const cards = categories.filter(c => c !== OTHER).map(c => {
+                // 只有同名類型時（例如政策遊說）不列子類；次數為 0 的類型不列
+                const subs = typesOf(c).filter(t => (t !== c || typesOf(c).length > 1) && typeCount[t]);
+                return `<div class="ledger-row${catCount[c] ? '' : ' is-zero'}" style="--c:${colorOf(c)}">
+                    <span class="ledger-num">${catCount[c]}</span>
+                    <span class="ledger-text">
+                        <span class="ledger-name">${esc(c)}</span>
+                        ${subs.length ? `<span class="ledger-sub">${subs.map(t => `${esc(t)} ${typeCount[t]}`).join('、')}</span>` : ''}
+                    </span>
+                </div>`;
+            }).join('');
+            const otherTypes = typesOf(OTHER).filter(t => typeCount[t]);
+            const other = categories.includes(OTHER) && catCount[OTHER]
+                ? `<p class="cat-other">其他 ${catCount[OTHER]}（${otherTypes.map(t => `${esc(t)} ${typeCount[t]}`).join('、')}）</p>` : '';
+            const title = filters.period.size ? [...filters.period].sort().map(periodLabel).join('、') : '歷年';
+            document.getElementById('stats').innerHTML = `
+                <h2>${esc(title)}成果統計${data.as_of ? `<span class="as-of">資料更新日 <time datetime="${data.as_of}">${data.as_of}</time></span>` : ''}</h2>
+                <p class="stats-summary"><strong>${total}</strong> 行動記錄，媒體報導 <strong>${reports}</strong> 篇</p>
+                ${bar}
+                <div class="ledger">${cards}</div>
+                ${other}`;
+        }
+
+        const isFacebook = host => /(^|\.)(facebook\.com|fb\.com|fb\.watch)$/.test(host);
+        const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (_) { return ''; } };
+
+        // link: { url, title? }
+        function linkLabel(link) {
+            if (link.title) return link.title;
+            let url;
+            try { url = new URL(link.url); } catch (_) { return link.url; }
+            const host = url.hostname.replace(/^www\./, '');
+            if (isFacebook(host)) {
+                // 只有聯盟粉專路徑才算聯盟貼文；share 短網址等無法判斷來源的視為一般臉書貼文
+                return /^\/TaiwanWalkForWildlife(\/|$)/i.test(url.pathname) ? '聯盟臉書貼文' : '臉書貼文';
+            }
+            if (/(^|\.)instagram\.com$/.test(host)) return 'Instagram 貼文';
+            if (/(^|\.)(youtube\.com|youtu\.be)$/.test(host)) return 'YouTube 影片';
+            return host;
+        }
+
+        // 文字中的網址轉成連結：臉書顯示「（臉書貼文）」，其他顯示「連結」
+        function linkify(text) {
+            return text.split(/(https?:\/\/[^\s，。、；）)」』】]+)/).map((part, i) => {
+                if (i % 2 === 0) return esc(part);
+                const label = isFacebook(hostOf(part)) ? '（臉書貼文）' : '連結';
+                return `<a href="${esc(part)}" ${linkAttrs}>${label}</a>`;
+            }).join('');
+        }
+
+        function renderDetails(e) {
+            const parts = [];
+            if (e.role === '共同主辦') {
+                parts.push(`<p>共同主辦${e.partners ? '：' + esc(e.partners) : ''}</p>`);
+            } else if (e.partners) {
+                parts.push(`<p><span class="label">合作單位：</span>${esc(e.partners)}</p>`);
+            }
+            if (e.location) parts.push(`<p><span class="label">地點：</span>${esc(e.location)}</p>`);
+            if (e.participants != null) parts.push(`<p><span class="label">參與人數：</span>${e.participants.toLocaleString()} 人</p>`);
+            if (e.result) parts.push(`<p class="result"><span class="label">成果與後續：</span>${linkify(e.result)}</p>`);
+            if (e.reports.length) {
+                parts.push(`<ul class="reports">${e.reports.map(r => {
+                    const o = outlets[r.outlet] || { name: r.outlet, type: '' };
+                    return `<li><span class="report-date">${r.date}</span><span class="report-outlet" title="${esc(o.type)}">${esc(o.name)}</span><a href="${esc(r.url)}" ${linkAttrs}>${esc(r.title || r.url)}</a></li>`;
+                }).join('')}</ul>`);
+            }
+            return parts.join('');
+        }
+
+        function renderEvent(e) {
+            const details = renderDetails(e);
+            const end = e.end_date ? `<span class="date-end">${e.end_date.slice(0, 4) === e.date.slice(0, 4) ? e.end_date.slice(5) : e.end_date}</span>` : '';
+            const link = e.links.map(l =>
+                `<a class="main-link" href="${esc(l.url)}" ${linkAttrs} data-tip="${esc(linkLabel(l))}" aria-label="${esc(linkLabel(l))}">${LINK_ICON}</a>`
+            ).join('');
+            const toggle = details ? `<button type="button" class="event-toggle">詳細${e.reports.length ? `（${e.reports.length} 篇報導）` : ''}</button>` : '';
+            const cls = ['event-item', details && 'has-details', opened.has(e.id) && 'open'].filter(Boolean).join(' ');
+            return `<div class="${cls}" id="${esc(e.id)}" data-id="${esc(e.id)}">
+                <span class="event-date">${e.date}${end}</span>
+                <div class="event-content">
+                    <span class="event-title">${esc(e.title)}</span>${link}
+                    <div class="event-meta">
+                        <span class="event-type" title="${esc(e.category)}">${esc(e.type)}${countOf(e) > 1 ? ` ×${countOf(e)}` : ''}</span>
+                        ${e.topics.map(t => `<span class="event-topic">${esc(t)}</span>`).join('')}
+                        ${toggle ? `<div class="toggle-zone">${toggle}</div>` : ''}
+                        <a class="event-id" href="#${esc(e.id)}" title="此事件的連結">${esc(e.id)}</a>
+                    </div>
+                    ${details ? `<div class="event-details">${details}</div>` : ''}
+                </div>
+            </div>`;
+        }
+
+        let visibleIds = [];
+
+        // 隨打即找：以空白分隔多個關鍵字，須全部符合（不分大小寫）
+        let searchWords = [];
+        const searchText = new Map();
+        function textOf(e) {
+            if (!searchText.has(e.id)) {
+                searchText.set(e.id, [
+                    e.id, e.title, e.type, e.category, ...e.topics, e.role, e.partners, e.location, e.result, ...e.links.map(l => l.title),
+                    ...e.reports.flatMap(r => [r.title, r.outlet, outlets[r.outlet]?.name]),
+                ].filter(Boolean).join('\n').toLowerCase());
+            }
+            return searchText.get(e.id);
+        }
+        const matchSearch = e => searchWords.every(w => textOf(e).includes(w));
+        const searchInput = document.getElementById('search');
+        function setSearch(value) {
+            searchInput.value = value;
+            searchWords = value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        }
+        searchInput.addEventListener('input', () => {
+            setSearch(searchInput.value);
+            renderEvents();
+        });
+        document.getElementById('search-reset').addEventListener('click', () => {
+            setSearch('');
+            renderEvents();
+            searchInput.focus();
+        });
+
+        // 網址帶 #事件ID 時捲動到該事件並展開；被篩選掉時先清除篩選與搜尋
+        function gotoHash() {
+            const id = decodeURIComponent(location.hash.slice(1));
+            if (!id || !data.events.some(e => e.id === id)) return;
+            if (!document.getElementById(id)) {
+                Object.values(filters).forEach(s => s.clear());
+                setSearch('');
+                syncFilterButtons();
+                render();
+            }
+            const el = document.getElementById(id);
+            opened.add(id);
+            el.classList.add('open');
+            setToggleAllState(null);
+            el.scrollIntoView({ block: 'start' });
+        }
+        window.addEventListener('hashchange', gotoHash);
+
+        function renderEvents() {
+            const events = data.events.filter(e => pass('period', periodOf(e.date)) && pass('type', e.type) && passTopics(e.topics) && matchSearch(e));
+            visibleIds = events.map(e => e.id);
+            // 不公開事件沒有議題，選了議題就不列出
+            // 搜尋時也不列出（沒有可比對的文字）
+            const hidden = filters.topic.size || searchWords.length ? [] : data.hidden.filter(h => pass('period', h.period) && pass('type', h.type));
+            const hiddenTotal = hidden.reduce((n, h) => n + h.events, 0);
+            document.getElementById('result-count').textContent =
+                (searchWords.length || Object.values(filters).some(s => s.size) ? `符合條件的有 ${events.length} 件` : `共 ${events.length} 件`);
+
+            const listEl = document.getElementById('event-list');
+            if (!events.length && !hiddenTotal) {
+                listEl.innerHTML = '<p style="text-align:center;color:#888;padding:40px;">暫無資料</p>';
+                return;
+            }
+            const periods = uniq(events.map(e => periodOf(e.date)));
+            let html = periods.map(p =>
+                `<h2 class="period-heading">${periodLabel(p)}</h2>` +
+                events.filter(e => periodOf(e.date) === p).map(renderEvent).join('')
+            ).join('');
+            if (hiddenTotal) {
+                const byType = {};
+                hidden.forEach(h => byType[h.type] = (byType[h.type] || 0) + h.events);
+                const detail = Object.keys(data.type_categories).filter(t => byType[t]).map(t => `${esc(t)} ${byType[t]} 次`).join('、');
+                html += `<div class="hidden-block"><p>另有 ${hiddenTotal} 次未揭露細節的工作：${detail}。</p><p>${HIDDEN_NOTE}</p></div>`;
+            }
+            listEl.innerHTML = html;
+        }
+
+        document.getElementById('event-list').addEventListener('click', ev => {
+            const zone = ev.target.closest('.toggle-zone');
+            if (!zone) return;
+            const item = zone.closest('.event-item');
+            const id = item.dataset.id;
+            opened.has(id) ? opened.delete(id) : opened.add(id);
+            item.classList.toggle('open', opened.has(id));
+            setToggleAllState(null);
+        });
+
+        // 「全部展開／全部收合」的選中狀態；個別切換後兩者都不選
+        function setToggleAllState(open) {
+            document.querySelectorAll('.toggle-all button').forEach(b =>
+                b.classList.toggle('active', open !== null && b.dataset.open === (open ? '1' : '0')));
+        }
+
+        document.querySelector('.toggle-all').addEventListener('click', ev => {
+            const btn = ev.target.closest('button');
+            if (!btn) return;
+            if (btn.dataset.open === '1') visibleIds.forEach(id => opened.add(id));
+            else opened.clear();
+            setToggleAllState(btn.dataset.open === '1');
+            document.querySelectorAll('#event-list .event-item.has-details').forEach(el =>
+                el.classList.toggle('open', opened.has(el.dataset.id)));
+        });
+    </script>
+</body>
+</html>

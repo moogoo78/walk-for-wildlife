@@ -48,6 +48,10 @@ Conventions the render logic in `news.html` depends on:
 - Watch for date typos in the source (e.g. year slips) and normalize to `YYYY-MM-DD`.
 - Strip tracking params (`fbclid`, `utm_*`, Facebook `__cft__`/`__tn__`, MSN render junk) from URLs, but preserve functional query params that identify the article/video (e.g. `unid=`, YouTube `v=`, chinatimes `?chdtv`).
 
+## 行動記錄 (activities) 頁面資料來源
+
+`activities.html` 的資料有額外的建置流程：資料來源是 `source/` 目錄中的 excel 登記表（不進版控），以 `python3 scripts/build_activities.py` 建置出公開的 `activities.json`。JSON 規格、建置與驗證規則見 `docs/activities.md`。
+
 ## Git / deploy
 
 `main` is the deployed branch (GitHub Pages). Commits to `main` go live. The remote is SSH (`git@github.com:…`); in some environments outbound port 22 is blocked — if `git push` hangs, SSH over port 443 (`ssh.github.com`) is the workaround.
