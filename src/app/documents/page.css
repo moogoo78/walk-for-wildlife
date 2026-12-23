@@ -1,0 +1,11 @@
+.page-documents .construction-box {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff8e6;
+    border: 2px dashed #d4a843;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.page-documents .construction-icon { font-size: 4em; margin-bottom: 20px; }
+.page-documents .construction-text { color: #666; font-size: 1.2em; }
