@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev -p ${PORT:-3000}",
     "build": "next build && node scripts/legacy-redirects.mjs",
+    "preview": "python3 -m http.server 8000 --bind 127.0.0.1 --directory out",
     "lint": "eslint"
   },
   "dependencies": {

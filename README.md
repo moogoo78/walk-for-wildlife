@@ -2,35 +2,38 @@
 
 Taiwan Wildlife Parade — 為野生動物而走聯盟官方網站原始碼。
 
-本站為靜態網站，透過 GitHub Pages 部署於 <https://walkforwildlife.org.tw>。
+本站以 [Next.js](https://nextjs.org/) 靜態輸出（static export）建置，透過 GitHub Pages 部署於 <https://walkforwildlife.org.tw>。
 
 ## 頁面
 
-- `index.html` — 首頁
-- `news.html` — 訊息專區（從 `news.json` 讀取最新消息）
-- `member.html` — 組織架構
-- `about.html` — 組織章程
-- `join.html` — 加入我們
-- `donate.html` — 捐款支持
-- `documents.html` — 相關文獻
+| 網址 | 原始碼 | 說明 |
+|---|---|---|
+| `/` | `src/app/page.tsx` | 首頁 |
+| `/event/` | `src/app/event/` | 2026 遊行活動頁 |
+| `/activities/` | `src/app/activities/` | 行動記錄（資料：`data/activities.json`、`data/outlets.json`） |
+| `/member/` | `src/app/member/` | 組織架構 |
+| `/about/` | `src/app/about/` | 組織章程 |
+| `/join/` | `src/app/join/` | 加入我們 |
+| `/donate/` | `src/app/donate/` | 捐款支持、捐款徵信 |
+| `/documents/` | `src/app/documents/` | 相關文獻（建置中，未放在選單） |
+| `/news/` | `src/app/news/` | 訊息專區（資料：`data/news.json`；已不在選單，保留給既有連結） |
 
-## 其他檔案
+舊網址（例如 `/about.html`）在建置後會產生轉址頁，自動導向新網址。
 
-- `banner.jpg` — 活動主視覺
-- `CNAME` — GitHub Pages 自訂網域設定
-- `news.json` — 訊息專區資料來源
-- `robots.txt` / `sitemap.xml` — 搜尋引擎索引設定
-- `source/` — 原始文件存檔（章程修訂檔等）
+## 本機開發
 
-## 本機預覽
-
-在專案根目錄執行任一靜態檔案伺服器即可：
+需要 Node.js 20 以上與 [pnpm](https://pnpm.io/)。
 
 ```sh
-python3 -m http.server 8000
+pnpm install
+pnpm dev      # 開發伺服器 http://localhost:3000
+pnpm build    # 輸出靜態網站到 out/
+pnpm preview  # 在 http://localhost:8000 預覽 out/ 的內容（需要 python3，先執行 pnpm build）
 ```
 
-然後開啟 <http://localhost:8000>。
+## 部署
+
+推送到 `main` 分支後，GitHub Actions（`.github/workflows/deploy.yml`）會自動建置並發布到 GitHub Pages。repo 的 Settings → Pages → Source 需設為「GitHub Actions」。
 
 ## 聯絡
 
