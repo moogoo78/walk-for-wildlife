@@ -26,7 +26,7 @@ Taiwan Wildlife Parade — 為野生動物而走聯盟官方網站原始碼。
 
 ```sh
 pnpm install
-pnpm dev      # 開發伺服器 http://localhost:3000
+pnpm dev      # 開發伺服器（預設 3000 埠，被占用時自動改用下一個）
 pnpm build    # 輸出靜態網站到 out/
 pnpm preview  # 在 http://localhost:8000 預覽 out/ 的內容（需要 python3，先執行 pnpm build）
 ```

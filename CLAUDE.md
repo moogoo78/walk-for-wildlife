@@ -10,7 +10,7 @@ Website for 為野生動物而走聯盟 (Taiwan Wildlife Parade), built with **N
 
 ```sh
 pnpm install
-pnpm dev          # dev server, http://localhost:3000
+pnpm dev          # dev server (default port 3000; moves to the next free port if taken)
 pnpm build        # static export to out/ (+ legacy .html redirect pages)
 pnpm preview      # serve the built out/ at http://localhost:8000 (needs python3; run pnpm build first)
 pnpm lint
