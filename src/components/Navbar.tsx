@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/SiteLink';
 import { useState } from 'react';
 
 export type NavKey = 'event' | 'activities' | 'member' | 'about' | 'join' | 'donate';

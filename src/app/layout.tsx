@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import ProgressBar from '@/components/ProgressBar';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
@@ -15,7 +16,9 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-TW">
-      <body>{children}</body>
+      <body>
+        <ProgressBar>{children}</ProgressBar>
+      </body>
     </html>
   );
 }
