@@ -7,18 +7,18 @@
 }
 .page-about h1 {
     text-align: center;
-    color: #2c5530;
+    color: var(--green-dark);
     font-size: 2em;
     margin-bottom: 10px;
     padding-bottom: 20px;
-    border-bottom: 3px solid #4a7c59;
+    border-bottom: 3px solid var(--green);
 }
 .page-about h2 {
-    color: #2c5530;
+    color: var(--green-dark);
     font-size: 1.4em;
     margin: 30px 0 15px;
     padding-left: 10px;
-    border-left: 4px solid #4a7c59;
+    border-left: 4px solid var(--green);
 }
 .page-about .article {
     margin-bottom: 20px;
@@ -28,7 +28,7 @@
 }
 .page-about .article-title {
     font-weight: bold;
-    color: #2c5530;
+    color: var(--green-dark);
 }
 .page-about .article-content { margin-top: 8px; }
 .page-about .list-item {

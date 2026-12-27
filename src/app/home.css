@@ -32,11 +32,11 @@
 .page-home .contact-info {
     margin-top: 40px;
     padding: 25px;
-    background: #f0f7f1;
+    background: var(--green-pale);
     border-radius: 10px;
 }
 .page-home .contact-info a {
-    color: #2c5530;
+    color: var(--green-dark);
     font-weight: bold;
     text-decoration: none;
 }
@@ -46,7 +46,7 @@
     .page-home .animal-icons { letter-spacing: 5px; font-size: 2em; }
 }
 .page-home .event-banner {
-    background: linear-gradient(135deg, #2c5530 0%, #4a7c59 55%, #8a9a4e 100%);
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 55%, var(--olive) 100%);
     color: #fff;
     text-align: center;
     padding: 18px 20px;
@@ -70,7 +70,7 @@
     text-decoration: none;
     transition: filter 0.3s;
     background: #f0ead2;
-    color: #2c5530;
+    color: var(--green-dark);
     font-weight: bold;
     border-radius: 6px;
     padding: 2px 16px;

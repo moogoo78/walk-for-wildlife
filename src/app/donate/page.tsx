@@ -226,7 +226,7 @@ export default function DonatePage() {
           <div className="disclosure-foot">
             ※ 本徵信明細依《公益勸募條例》辦理，僅列示 2026 年 1 月至 6 月之捐款紀錄。<br />
             {' '}※ 如捐款資料有誤或欲更正徵信方式，歡迎來信{' '}
-            <a href="mailto:taiwanwalkforwildlife@gmail.com" style={{ color: '#4a7c59', textDecoration: 'none' }}>taiwanwalkforwildlife@gmail.com</a> 與我們聯繫。
+            <a href="mailto:taiwanwalkforwildlife@gmail.com" style={{ color: 'var(--green)', textDecoration: 'none' }}>taiwanwalkforwildlife@gmail.com</a> 與我們聯繫。
           </div>
 
             </DisclosureCard>

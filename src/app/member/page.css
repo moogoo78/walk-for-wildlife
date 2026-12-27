@@ -6,7 +6,7 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 .page-member .member-table th {
-    background: #2c5530;
+    background: var(--green-dark);
     color: #fff;
     padding: 15px 20px;
     text-align: center;
@@ -18,4 +18,4 @@
     text-align: center;
 }
 .page-member .member-table tr:hover { background: #f5f9f5; }
-.page-member .member-table .position { color: #2c5530; font-weight: 500; }
+.page-member .member-table .position { color: var(--green-dark); font-weight: 500; }

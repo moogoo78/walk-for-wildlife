@@ -1,5 +1,5 @@
 .page-join .intro-section {
-    background: #f0f7f1;
+    background: var(--green-pale);
     padding: 30px;
     border-radius: 10px;
     margin-bottom: 40px;
@@ -21,7 +21,7 @@
 .page-join .form-group { margin-bottom: 25px; }
 .page-join .form-group label {
     display: block;
-    color: #2c5530;
+    color: var(--green-dark);
     font-weight: 500;
     margin-bottom: 8px;
     font-size: 1em;
@@ -37,16 +37,11 @@
 }
 .page-join .form-group input:focus, .page-join .form-group textarea:focus {
     outline: none;
-    border-color: #4a7c59;
+    border-color: var(--green);
 }
 .page-join .form-group textarea {
     resize: vertical;
     min-height: 120px;
-}
-.page-join .form-group .help-text {
-    font-size: 0.9em;
-    color: #666;
-    margin-top: 5px;
 }
 .page-join .checkbox-group { margin-top: 10px; }
 .page-join .checkbox-group label {
@@ -60,7 +55,7 @@
     margin-right: 8px;
 }
 .page-join .submit-btn {
-    background: #2c5530;
+    background: var(--green-dark);
     color: #fff;
     padding: 12px 40px;
     border: none;
@@ -71,5 +66,5 @@
     transition: background 0.3s;
     width: 100%;
 }
-.page-join .submit-btn:hover { background: #4a7c59; }
+.page-join .submit-btn:hover { background: var(--green); }
 .page-join .required { color: #d44; }

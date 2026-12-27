@@ -2,8 +2,8 @@
 html:has(.page-event) { scroll-behavior: smooth; }
 /* Hero */
 .page-event .hero {
-    background: #8a9a4e;
-    background: linear-gradient(135deg, #2c5530 0%, #4a7c59 55%, #8a9a4e 100%);
+    background: var(--olive);
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 55%, var(--olive) 100%);
     color: #fff;
     text-align: center;
     padding: 60px 20px 50px;
@@ -31,7 +31,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
     display: inline-block;
     margin-top: 20px;
     background: #f0ead2;
-    color: #2c5530;
+    color: var(--green-dark);
     font-weight: bold;
     border-radius: 6px;
     padding: 6px 18px;
@@ -60,17 +60,17 @@ html:has(.page-event) { scroll-behavior: smooth; }
 .page-event .section-nav a {
     display: block;
     white-space: nowrap;
-    color: #4a7c59;
+    color: var(--green);
     text-decoration: none;
     padding: 10px 14px;
     border-bottom: 3px solid transparent;
     transition: color 0.3s, border-color 0.3s;
 }
-.page-event .section-nav a:hover { color: #2c5530; }
+.page-event .section-nav a:hover { color: var(--green-dark); }
 .page-event .section-nav a.current {
-    color: #2c5530;
+    color: var(--green-dark);
     font-weight: bold;
-    border-bottom-color: #4a7c59;
+    border-bottom-color: var(--green);
 }
 .page-event .container {
     max-width: 1000px;
@@ -79,11 +79,11 @@ html:has(.page-event) { scroll-behavior: smooth; }
     background: #fff;
 }
 .page-event h2 {
-    color: #2c5530;
+    color: var(--green-dark);
     font-size: 1.5em;
     margin: 10px 0 20px;
     padding-left: 10px;
-    border-left: 4px solid #4a7c59;
+    border-left: 4px solid var(--green);
 }
 .page-event section { margin-bottom: 50px; scroll-margin-top: 120px; }
 /* Info cards */
@@ -93,23 +93,23 @@ html:has(.page-event) { scroll-behavior: smooth; }
     gap: 16px;
 }
 .page-event .info-card {
-    background: #f8faf8;
+    background: var(--bg-pale);
     border: 1px solid #e0eae0;
     border-radius: 8px;
     padding: 20px;
 }
 .page-event .info-card .label {
-    color: #4a7c59;
+    color: var(--green);
     font-size: 0.9em;
     font-weight: bold;
 }
 .page-event .info-card .value {
     font-size: 1.2em;
-    color: #2c5530;
+    color: var(--green-dark);
     font-weight: bold;
 }
 .page-event .info-card a {
-    color: #4a7c59;
+    color: var(--green);
     font-size: 0.9em;
 }
 /* Schedule */
@@ -132,13 +132,13 @@ html:has(.page-event) { scroll-behavior: smooth; }
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: #4a7c59;
+    background: var(--green);
     border: 2px solid #fff;
-    box-shadow: 0 0 0 2px #4a7c59;
+    box-shadow: 0 0 0 2px var(--green);
 }
 .page-event .timeline .time {
     font-weight: bold;
-    color: #2c5530;
+    color: var(--green-dark);
     min-width: 60px;
     font-variant-numeric: tabular-nums;
 }
@@ -163,7 +163,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
     display: block;
 }
 .page-event .speaker-photo .placeholder {
-    background: #8a9a4e;
+    background: var(--olive);
     color: #f0ead2;
     display: flex;
     flex-direction: column;
@@ -175,7 +175,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
 .page-event .speaker-photo .placeholder span { font-size: 3.5em; line-height: 1.2; }
 .page-event .relay-no {
     display: inline-block;
-    background: #2c5530;
+    background: var(--green-dark);
     color: #fff;
     font-size: 0.85em;
     border-radius: 4px;
@@ -183,7 +183,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
     margin-bottom: 6px;
 }
 .page-event .speaker h3 {
-    color: #2c5530;
+    color: var(--green-dark);
     font-size: 1.4em;
     line-height: 1.4;
 }
@@ -194,24 +194,24 @@ html:has(.page-event) { scroll-behavior: smooth; }
 }
 .page-event .speaker .talk-topic {
     background: #f0ead2;
-    border-left: 4px solid #8a9a4e;
+    border-left: 4px solid var(--olive);
     padding: 8px 14px;
     margin: 10px 0 12px;
     border-radius: 0 6px 6px 0;
 }
 .page-event .speaker p { margin-bottom: 10px; }
 .page-event .speaker ul { margin: 0 0 10px 20px; }
-.page-event .speaker h4 { color: #4a7c59; margin: 14px 0 4px; }
+.page-event .speaker h4 { color: var(--green); margin: 14px 0 4px; }
 .page-event .speaker details summary {
     cursor: pointer;
-    color: #4a7c59;
+    color: var(--green);
     font-weight: bold;
     margin-bottom: 8px;
 }
 .page-event .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .page-event .tag {
     background: #e8f0e8;
-    color: #2c5530;
+    color: var(--green-dark);
     font-size: 0.85em;
     border-radius: 999px;
     padding: 1px 12px;
@@ -224,11 +224,11 @@ html:has(.page-event) { scroll-behavior: smooth; }
 }
 .page-event .sign-card {
     display: block;
-    background: #f8faf8;
+    background: var(--bg-pale);
     border: 1px solid #e0eae0;
     border-radius: 8px;
     overflow: hidden;
-    color: #2c5530;
+    color: var(--green-dark);
     text-decoration: none;
     transition: box-shadow 0.3s, transform 0.3s;
 }
@@ -251,7 +251,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
 .page-event .sign-card .sign-text { font-weight: bold; }
 .page-event .sign-card .sign-dl {
     flex-shrink: 0;
-    background: #2c5530;
+    background: var(--green-dark);
     color: #fff;
     font-size: 0.85em;
     border-radius: 4px;
@@ -265,7 +265,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
     align-items: start;
 }
 .page-event .stall {
-    background: #f8faf8;
+    background: var(--bg-pale);
     border: 1px solid #e0eae0;
     border-radius: 8px;
     padding: 16px;
@@ -276,12 +276,12 @@ html:has(.page-event) { scroll-behavior: smooth; }
     height: 76px;
     flex-shrink: 0;
     border-radius: 50%;
-    border: 3px solid #8a9a4e;
+    border: 3px solid var(--olive);
     background: #fff;
 }
 .page-event .stall-no {
     display: inline-block;
-    background: #8a9a4e;
+    background: var(--olive);
     color: #fff;
     font-size: 0.8em;
     border-radius: 999px;
@@ -290,7 +290,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
     padding: 0 6px;
 }
 .page-event .stall h3 {
-    color: #2c5530;
+    color: var(--green-dark);
     font-size: 1.05em;
     line-height: 1.4;
     margin-top: 2px;
@@ -299,7 +299,7 @@ html:has(.page-event) { scroll-behavior: smooth; }
 .page-event .stall details { margin-top: 10px; }
 .page-event .stall details summary {
     cursor: pointer;
-    color: #4a7c59;
+    color: var(--green);
     font-weight: bold;
     font-size: 0.95em;
 }

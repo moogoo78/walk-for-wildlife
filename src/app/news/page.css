@@ -7,16 +7,16 @@
 }
 .page-news .topic-tab {
     padding: 8px 16px;
-    border: 1px solid #2c5530;
+    border: 1px solid var(--green-dark);
     border-radius: 20px;
     background: #fff;
-    color: #2c5530;
+    color: var(--green-dark);
     cursor: pointer;
     font-size: 0.9em;
     transition: all 0.3s;
 }
 .page-news .topic-tab:hover, .page-news .topic-tab.active {
-    background: #2c5530;
+    background: var(--green-dark);
     color: #fff;
 }
 .page-news .news-list { margin-top: 20px; }
@@ -44,20 +44,20 @@
 .page-news .news-link {
     display: inline-block;
     padding: 5px 12px;
-    background: #2c5530;
+    background: var(--green-dark);
     color: #fff;
     text-decoration: none;
     border-radius: 4px;
     font-size: 0.85em;
     margin-top: 5px;
 }
-.page-news .news-link:hover { background: #4a7c59; }
+.page-news .news-link:hover { background: var(--green); }
 .page-news .news-meta {
     font-size: 0.8em;
     color: #888;
 }
 .page-news .news-source {
-    background: #f0f7f1;
+    background: var(--green-pale);
     padding: 2px 8px;
     border-radius: 3px;
     margin-right: 8px;
