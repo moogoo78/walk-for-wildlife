@@ -55,6 +55,7 @@ body {
 .nav-menu .dropdown > a::after { content: ' ▾'; font-size: 0.8em; }
 .nav-menu .dropdown-menu {
     display: none;
+    list-style: none;
     position: absolute;
     top: 100%;
     left: 0;
