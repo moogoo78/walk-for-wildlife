@@ -1,5 +1,7 @@
 'use client';
 
+import styles from './page.module.css';
+
 // 送出時不經伺服器，組成 mailto 連結開啟使用者的郵件程式
 export default function JoinForm() {
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -10,7 +12,7 @@ export default function JoinForm() {
     const email = value('email');
     const phone = value('phone');
     const message = value('message');
-    const interests = Array.from(form.querySelectorAll<HTMLInputElement>('.checkbox-group input[type="checkbox"]:checked'))
+    const interests = Array.from(form.querySelectorAll<HTMLInputElement>('input[type="checkbox"]:checked'))
       .map(checkbox => checkbox.value);
 
     let emailBody = `姓名：${name}\n`;
@@ -27,25 +29,25 @@ export default function JoinForm() {
   };
 
   return (
-    <form className="join-form" id="joinForm" onSubmit={onSubmit}>
-      <div className="form-group">
-        <label htmlFor="name">姓名 <span className="required">*</span></label>{' '}
+    <form className={styles.joinForm} id="joinForm" onSubmit={onSubmit}>
+      <div className={styles.formGroup}>
+        <label htmlFor="name">姓名 <span className={styles.required}>*</span></label>{' '}
         <input type="text" id="name" name="name" required />
       </div>
 
-      <div className="form-group">
-        <label htmlFor="email">電子郵件 <span className="required">*</span></label>{' '}
+      <div className={styles.formGroup}>
+        <label htmlFor="email">電子郵件 <span className={styles.required}>*</span></label>{' '}
         <input type="email" id="email" name="email" required />
       </div>
 
-      <div className="form-group">
+      <div className={styles.formGroup}>
         <label htmlFor="phone">電話</label>{' '}
         <input type="tel" id="phone" name="phone" />
       </div>
 
-      <div className="form-group">
+      <div className={styles.formGroup}>
         <label>我想參與的方式：</label>
-        <div className="checkbox-group">
+        <div className={styles.checkboxGroup}>
           <label><input type="checkbox" name="volunteer" value="志工服務" /> 志工服務</label>{' '}
           <label><input type="checkbox" name="event" value="活動參與" /> 活動參與</label>{' '}
           <label><input type="checkbox" name="donation" value="捐款支持" /> 捐款支持</label>{' '}
@@ -54,12 +56,12 @@ export default function JoinForm() {
         </div>
       </div>
 
-      <div className="form-group">
-        <label htmlFor="message">留言 <span className="required">*</span></label>
+      <div className={styles.formGroup}>
+        <label htmlFor="message">留言 <span className={styles.required}>*</span></label>
         <textarea id="message" name="message" required placeholder="請告訴我們您的想法或需求..."></textarea>
       </div>
 
-      <button type="submit" className="submit-btn">送出</button>
+      <button type="submit" className={styles.submitBtn}>送出</button>
     </form>
   );
 }

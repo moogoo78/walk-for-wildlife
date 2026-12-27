@@ -1,21 +1,21 @@
-.page-member .member-table {
+.memberTable {
     width: 100%;
     max-width: 600px;
     margin: 0 auto;
     border-collapse: collapse;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
-.page-member .member-table th {
+.memberTable th {
     background: var(--green-dark);
     color: #fff;
     padding: 15px 20px;
     text-align: center;
     font-size: 1.1em;
 }
-.page-member .member-table td {
+.memberTable td {
     padding: 12px 20px;
     border-bottom: 1px solid #e0e0e0;
     text-align: center;
 }
-.page-member .member-table tr:hover { background: #f5f9f5; }
-.page-member .member-table .position { color: var(--green-dark); font-weight: 500; }
+.memberTable tr:hover { background: #f5f9f5; }
+.memberTable .position { color: var(--green-dark); font-weight: 500; }

@@ -1,5 +1,6 @@
 import { periodLabel, periodOf, uniq } from './format';
 import type { ActivitiesData } from './types';
+import styles from './page.module.css';
 
 const OTHER = '其他';
 // 四大類色彩：深林綠、苔綠、鼠尾草綠、步道土黃；其他為灰
@@ -35,36 +36,36 @@ export default function Stats({ data, periods }: { data: ActivitiesData; periods
   const title = periods.size ? [...periods].sort().map(periodLabel).join('、') : '歷年';
 
   return (
-    <section className="stats" id="stats">
+    <section className={styles.stats} id="stats">
       <h2>
         {title}成果統計
-        {data.as_of && <span className="as-of">資料更新日 <time dateTime={data.as_of}>{data.as_of}</time></span>}
+        {data.as_of && <span className={styles.asOf}>資料更新日 <time dateTime={data.as_of}>{data.as_of}</time></span>}
       </h2>
-      <p className="stats-summary"><strong>{total}</strong> 行動記錄，媒體報導 <strong>{reports}</strong> 篇</p>
+      <p className={styles.statsSummary}><strong>{total}</strong> 行動記錄，媒體報導 <strong>{reports}</strong> 篇</p>
       {total > 0 && (
-        <div className="share-bar" aria-hidden="true">
+        <div className={styles.shareBar} aria-hidden="true">
           {categories.filter(c => catCount[c]).map(c => (
             <span key={c} style={{ ...color(c), flexGrow: catCount[c] }} title={`${c} ${catCount[c]}`}></span>
           ))}
         </div>
       )}
-      <div className="ledger">
+      <div className={styles.ledger}>
         {mainCats.map(c => {
           // 只有同名類型時（例如政策遊說）不列子類；次數為 0 的類型不列
           const subs = typesOf(c).filter(t => (t !== c || typesOf(c).length > 1) && typeCount[t]);
           return (
-            <div key={c} className={catCount[c] ? 'ledger-row' : 'ledger-row is-zero'} style={color(c)}>
-              <span className="ledger-num">{catCount[c]}</span>
-              <span className="ledger-text">
-                <span className="ledger-name">{c}</span>
-                {subs.length > 0 && <span className="ledger-sub">{subs.map(t => `${t} ${typeCount[t]}`).join('、')}</span>}
+            <div key={c} className={catCount[c] ? styles.ledgerRow : `${styles.ledgerRow} ${styles.isZero}`} style={color(c)}>
+              <span className={styles.ledgerNum}>{catCount[c]}</span>
+              <span className={styles.ledgerText}>
+                <span className={styles.ledgerName}>{c}</span>
+                {subs.length > 0 && <span className={styles.ledgerSub}>{subs.map(t => `${t} ${typeCount[t]}`).join('、')}</span>}
               </span>
             </div>
           );
         })}
       </div>
       {categories.includes(OTHER) && catCount[OTHER] > 0 && (
-        <p className="cat-other">{`其他 ${catCount[OTHER]}（${otherTypes.map(t => `${t} ${typeCount[t]}`).join('、')}）`}</p>
+        <p className={styles.catOther}>{`其他 ${catCount[OTHER]}（${otherTypes.map(t => `${t} ${typeCount[t]}`).join('、')}）`}</p>
       )}
     </section>
   );

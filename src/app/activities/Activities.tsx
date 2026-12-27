@@ -5,6 +5,7 @@ import EventItem, { hasDetails } from './EventItem';
 import { periodLabel, periodOf, uniq } from './format';
 import Stats from './Stats';
 import type { ActivitiesData, ActivityEvent, Outlets } from './types';
+import styles from './page.module.css';
 
 const HIDDEN_NOTE = '※部分工作如私下拜會、閉門會議，因涉及合作對象或進行中的協商，不公開細節，但同樣納入統計數字。';
 
@@ -136,24 +137,24 @@ export default function Activities({ data, outlets }: { data: ActivitiesData; ou
   return (
     <>
       <Stats data={data} periods={filters.period} />
-      <div className="filter-area">
+      <div className={styles.filterArea}>
         <div id="filters">
           {filterRows.map(({ key, label, values, fmt }) => (
-            <div className="filter-row" data-key={key} key={key}>
-              <span className="filter-label">{label}</span>
-              <div className="filter-options">
-                <button className={filters[key].size === 0 ? 'topic-tab active' : 'topic-tab'} onClick={ev => onFilterClick(key, '', ev)}>全部</button>
+            <div className={styles.filterRow} data-key={key} key={key}>
+              <span className={styles.filterLabel}>{label}</span>
+              <div className={styles.filterOptions}>
+                <button className={filters[key].size === 0 ? `${styles.topicTab} ${styles.active}` : styles.topicTab} onClick={ev => onFilterClick(key, '', ev)}>全部</button>
                 {values.map(v => (
-                  <button key={v} className={filters[key].has(v) ? 'topic-tab active' : 'topic-tab'} onClick={ev => onFilterClick(key, v, ev)}>{fmt(v)}</button>
+                  <button key={v} className={filters[key].has(v) ? `${styles.topicTab} ${styles.active}` : styles.topicTab} onClick={ev => onFilterClick(key, v, ev)}>{fmt(v)}</button>
                 ))}
               </div>
             </div>
           ))}
         </div>
-        <p className="filter-hint">按住 Ctrl / ⌘ 可複選</p>
+        <p className={styles.filterHint}>按住 Ctrl / ⌘ 可複選</p>
       </div>
 
-      <div className="search-box">
+      <div className={styles.searchBox}>
         <input
           type="search"
           id="search"
@@ -165,11 +166,11 @@ export default function Activities({ data, outlets }: { data: ActivitiesData; ou
         />
         <button type="button" id="search-reset" onClick={resetSearch}>清除</button>
       </div>
-      <div className="list-bar">
-        <span className="result-count" id="result-count">{filtering ? `符合條件的有 ${events.length} 件` : `共 ${events.length} 件`}</span>
-        <span className="toggle-all">
-          <button type="button" className={allOpen === true ? 'active' : undefined} onClick={() => toggleAll(true)}>全部展開</button>{' '}
-          <button type="button" className={allOpen === false ? 'active' : undefined} onClick={() => toggleAll(false)}>全部收合</button>
+      <div className={styles.listBar}>
+        <span className={styles.resultCount} id="result-count">{filtering ? `符合條件的有 ${events.length} 件` : `共 ${events.length} 件`}</span>
+        <span className={styles.toggleAll}>
+          <button type="button" className={allOpen === true ? styles.active : undefined} onClick={() => toggleAll(true)}>全部展開</button>{' '}
+          <button type="button" className={allOpen === false ? styles.active : undefined} onClick={() => toggleAll(false)}>全部收合</button>
         </span>
       </div>
       <div id="event-list">
@@ -178,13 +179,13 @@ export default function Activities({ data, outlets }: { data: ActivitiesData; ou
         ) : (
           <>
             {periods.map(p => [
-              <h2 className="period-heading" key={p}>{periodLabel(p)}</h2>,
+              <h2 className={styles.periodHeading} key={p}>{periodLabel(p)}</h2>,
               ...events.filter(e => periodOf(e.date) === p).map(e => (
                 <EventItem key={e.id} e={e} outlets={outlets} open={opened.has(e.id)} onToggle={toggleOne} />
               )),
             ])}
             {hiddenTotal > 0 && (
-              <div className="hidden-block">
+              <div className={styles.hiddenBlock}>
                 <p>{`另有 ${hiddenTotal} 次未揭露細節的工作：${Object.keys(data.type_categories)
                   .filter(t => hiddenByType[t]).map(t => `${t} ${hiddenByType[t]} 次`).join('、')}。`}</p>
                 <p>{HIDDEN_NOTE}</p>

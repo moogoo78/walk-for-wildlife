@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import styles from './page.module.css';
 
 export type NewsItem = { date: string; source: string; url: string; topic: string; title: string };
 
@@ -14,24 +15,24 @@ export default function NewsList({ items }: { items: NewsItem[] }) {
 
   return (
     <>
-      <div id="topic-tabs" className="topic-tabs">
+      <div id="topic-tabs" className={styles.topicTabs}>
         {topics.map(t => (
-          <button key={t} className={t === topic ? 'topic-tab active' : 'topic-tab'} onClick={() => setTopic(t)}>{t}</button>
+          <button key={t} className={t === topic ? `${styles.topicTab} ${styles.active}` : styles.topicTab} onClick={() => setTopic(t)}>{t}</button>
         ))}
       </div>
-      <div id="news-list" className="news-list">
+      <div id="news-list" className={styles.newsList}>
         {filtered.length === 0 ? (
           <p style={{ textAlign: 'center', color: '#888', padding: '40px' }}>暫無資料</p>
         ) : filtered.map((n, i) => (
-          <div className="news-item" key={`${n.date}-${i}`}>
-            <span className="news-date">{n.date}</span>
-            <div className="news-content">
+          <div className={styles.newsItem} key={`${n.date}-${i}`}>
+            <span className={styles.newsDate}>{n.date}</span>
+            <div className={styles.newsContent}>
               {/* 標題是網址（沒有標題）時改顯示來源 */}
-              <span className="news-title">{n.title.startsWith('http') ? n.source : n.title}</span>
-              <div className="news-meta">
-                <span className="news-source">{n.source}</span>{' '}
-                <span className="news-topic">{n.topic}</span>{' '}
-                {n.url && n.url.startsWith('http') && <a href={n.url} target="_blank" className="news-link">查看連結</a>}
+              <span className={styles.newsTitle}>{n.title.startsWith('http') ? n.source : n.title}</span>
+              <div className={styles.newsMeta}>
+                <span className={styles.newsSource}>{n.source}</span>{' '}
+                <span className={styles.newsTopic}>{n.topic}</span>{' '}
+                {n.url && n.url.startsWith('http') && <a href={n.url} target="_blank" className={styles.newsLink}>查看連結</a>}
               </div>
             </div>
           </div>

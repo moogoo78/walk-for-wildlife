@@ -1,11 +1,11 @@
-.page-about .container {
+.container {
     max-width: 900px;
     margin: 0 auto;
     padding: 40px 20px;
     background: #fff;
     min-height: 100vh;
 }
-.page-about h1 {
+.page h1 {
     text-align: center;
     color: var(--green-dark);
     font-size: 2em;
@@ -13,30 +13,30 @@
     padding-bottom: 20px;
     border-bottom: 3px solid var(--green);
 }
-.page-about h2 {
+.page h2 {
     color: var(--green-dark);
     font-size: 1.4em;
     margin: 30px 0 15px;
     padding-left: 10px;
     border-left: 4px solid var(--green);
 }
-.page-about .article {
+.article {
     margin-bottom: 20px;
     padding: 15px;
     background: #fafafa;
     border-radius: 5px;
 }
-.page-about .article-title {
+.articleTitle {
     font-weight: bold;
     color: var(--green-dark);
 }
-.page-about .article-content { margin-top: 8px; }
-.page-about .list-item {
+.articleContent { margin-top: 8px; }
+.listItem {
     margin-left: 20px;
     margin-top: 5px;
 }
 @media (max-width: 768px) {
-    .page-about h1 { font-size: 1.5em; }
-    .page-about .container { padding: 20px 15px; }
-    .page-about .article { padding: 12px; }
+    .page h1 { font-size: 1.5em; }
+    .container { padding: 20px 15px; }
+    .article { padding: 12px; }
 }

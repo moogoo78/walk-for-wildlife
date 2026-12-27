@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import styles from './page.module.css';
 
 const SECTIONS = [
   { id: 'info', label: '活動資訊' },
@@ -37,7 +38,7 @@ export default function SectionNav() {
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
         current = sections.length - 1;
       }
-      links.forEach((a, i) => a.classList.toggle('current', i === current));
+      links.forEach((a, i) => a.classList.toggle(styles.current, i === current));
       // 窄螢幕時章節列可左右捲動，讓目前章節保持可見
       if (list.scrollWidth > list.clientWidth) {
         list.scrollLeft = links[current].offsetLeft - 12;
@@ -56,7 +57,7 @@ export default function SectionNav() {
   }, []);
 
   return (
-    <nav className="section-nav" aria-label="頁面章節" ref={navRef}>
+    <nav className={styles.sectionNav} aria-label="頁面章節" ref={navRef}>
       <ul ref={listRef}>
         {SECTIONS.map(s => <li key={s.id}><a href={`#${s.id}`}>{s.label}</a></li>)}
       </ul>

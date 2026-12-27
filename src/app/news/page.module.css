@@ -1,11 +1,11 @@
-.page-news .topic-tabs {
+.topicTabs {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 30px;
     justify-content: center;
 }
-.page-news .topic-tab {
+.topicTab {
     padding: 8px 16px;
     border: 1px solid var(--green-dark);
     border-radius: 20px;
@@ -15,33 +15,33 @@
     font-size: 0.9em;
     transition: all 0.3s;
 }
-.page-news .topic-tab:hover, .page-news .topic-tab.active {
+.topicTab:hover, .topicTab.active {
     background: var(--green-dark);
     color: #fff;
 }
-.page-news .news-list { margin-top: 20px; }
-.page-news .news-item {
+.newsList { margin-top: 20px; }
+.newsItem {
     padding: 15px 20px;
     border-bottom: 1px solid #eee;
     display: flex;
     gap: 15px;
     align-items: flex-start;
 }
-.page-news .news-item:hover { background: #f9f9f9; }
-.page-news .news-date {
+.newsItem:hover { background: #f9f9f9; }
+.newsDate {
     color: #888;
     font-size: 0.85em;
     white-space: nowrap;
     min-width: 90px;
 }
-.page-news .news-content { flex: 1; }
-.page-news .news-title {
+.newsContent { flex: 1; }
+.newsTitle {
     color: #333;
     font-weight: 500;
     display: block;
     margin-bottom: 8px;
 }
-.page-news .news-link {
+.newsLink {
     display: inline-block;
     padding: 5px 12px;
     background: var(--green-dark);
@@ -51,23 +51,23 @@
     font-size: 0.85em;
     margin-top: 5px;
 }
-.page-news .news-link:hover { background: var(--green); }
-.page-news .news-meta {
+.newsLink:hover { background: var(--green); }
+.newsMeta {
     font-size: 0.8em;
     color: #888;
 }
-.page-news .news-source {
+.newsSource {
     background: var(--green-pale);
     padding: 2px 8px;
     border-radius: 3px;
     margin-right: 8px;
 }
-.page-news .news-topic {
+.newsTopic {
     background: #e8f0e8;
     padding: 2px 8px;
     border-radius: 3px;
 }
 @media (max-width: 600px) {
-    .page-news .news-item { flex-direction: column; gap: 5px; }
-    .page-news .news-date { min-width: auto; }
+    .newsItem { flex-direction: column; gap: 5px; }
+    .newsDate { min-width: auto; }
 }

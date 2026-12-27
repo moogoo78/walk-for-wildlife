@@ -3,7 +3,6 @@ import Navbar from '@/components/Navbar';
 import { pageMetadata } from '@/lib/site';
 import news from '../../../data/news.json';
 import NewsList from './NewsList';
-import './page.css';
 
 // 站內已不提供連結（由行動記錄取代），保留頁面給既有的外部連結與搜尋結果
 export const metadata = pageMetadata({
@@ -15,7 +14,7 @@ export const metadata = pageMetadata({
 
 export default function NewsPage() {
   return (
-    <div className="page-news">
+    <>
       <Navbar />
 
       <div className="page-content">
@@ -23,6 +22,6 @@ export default function NewsPage() {
         <NewsList items={news} />
         <Footer />
       </div>
-    </div>
+    </>
   );
 }

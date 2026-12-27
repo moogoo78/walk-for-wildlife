@@ -1,71 +1,71 @@
 /* Banner */
-.page-home .banner {
+.banner {
     width: 100%;
     max-height: 400px;
     overflow: hidden;
 }
-.page-home .banner img {
+.banner img {
     width: 100%;
     height: auto;
     display: block;
 }
 /* Main container */
-.page-home .container {
+.container {
     max-width: 900px;
     margin: 0 auto;
     padding: 60px 20px;
     background: #fff;
     min-height: 50vh;
 }
-.page-home .about-content {
+.aboutContent {
     text-align: center;
     max-width: 600px;
     margin: 0 auto;
     font-size: 1.1em;
 }
-.page-home .about-content p { margin-bottom: 20px; }
-.page-home .animal-icons {
+.aboutContent p { margin-bottom: 20px; }
+.animalIcons {
     font-size: 2.5em;
     letter-spacing: 10px;
     margin: 30px 0;
 }
-.page-home .contact-info {
+.contactInfo {
     margin-top: 40px;
     padding: 25px;
     background: var(--green-pale);
     border-radius: 10px;
 }
-.page-home .contact-info a {
+.contactInfo a {
     color: var(--green-dark);
     font-weight: bold;
     text-decoration: none;
 }
-.page-home .contact-info a:hover { text-decoration: underline; }
+.contactInfo a:hover { text-decoration: underline; }
 @media (max-width: 768px) {
-    .page-home .container { padding: 40px 15px; }
-    .page-home .animal-icons { letter-spacing: 5px; font-size: 2em; }
+    .container { padding: 40px 15px; }
+    .animalIcons { letter-spacing: 5px; font-size: 2em; }
 }
-.page-home .event-banner {
+.eventBanner {
     background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 55%, var(--olive) 100%);
     color: #fff;
     text-align: center;
     padding: 18px 20px;
 }
-.page-home .event-banner .event-title {
+.eventBanner .eventTitle {
     font-size: 1.3em;
     font-weight: bold;
 }
-.page-home .event-banner .event-meta { opacity: 0.9; }
-.page-home .event-banner .event-meta span { white-space: nowrap; }
-.page-home .event-banner .event-title a { color: inherit; text-decoration: none; }
-.page-home .event-banner .event-actions {
+.eventBanner .eventMeta { opacity: 0.9; }
+.eventBanner .eventMeta span { white-space: nowrap; }
+.eventBanner .eventTitle a { color: inherit; text-decoration: none; }
+.eventBanner .eventActions {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
     margin-top: 8px;
 }
-.page-home .event-banner .event-cta {
+.eventBanner .eventCta {
     display: inline-block;
     text-decoration: none;
     transition: filter 0.3s;
@@ -75,8 +75,8 @@
     border-radius: 6px;
     padding: 2px 16px;
 }
-.page-home .event-banner .event-cta:hover { filter: brightness(1.08); }
+.eventBanner .eventCta:hover { filter: brightness(1.08); }
 @media (max-width: 768px) {
-    .page-home .event-banner { padding: 14px 16px; }
-    .page-home .event-banner .event-title { font-size: 1.1em; }
+    .eventBanner { padding: 14px 16px; }
+    .eventBanner .eventTitle { font-size: 1.1em; }
 }

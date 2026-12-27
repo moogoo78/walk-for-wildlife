@@ -1,5 +1,5 @@
 /* 全站共用樣式：重設、導覽列、頁尾，以及多數內頁共用的 .page-content／.page-title。
-   各頁專屬樣式放在該頁目錄的 page.css，選擇器一律加上 .page-xxx 前綴，避免頁面之間互相影響。 */
+   各頁專屬樣式放在該頁目錄的 page.module.css（CSS Modules），class 名稱自動隔離，頁面之間不會互相影響。 */
 :root {
     --green-dark: #2c5530; /* 品牌深綠：導覽列、標題、主要按鈕 */
     --green: #4a7c59;      /* 品牌中綠：邊線、hover */

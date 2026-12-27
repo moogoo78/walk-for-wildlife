@@ -1,7 +1,7 @@
 import Footer from '@/components/Footer';
 import Navbar from '@/components/Navbar';
 import { pageMetadata } from '@/lib/site';
-import './page.css';
+import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '相關文獻',
@@ -12,17 +12,17 @@ export const metadata = pageMetadata({
 
 export default function DocumentsPage() {
   return (
-    <div className="page-documents">
+    <>
       <Navbar />
 
       <div className="page-content">
         <h1 className="page-title">相關文獻</h1>
-        <div className="construction-box">
-          <div className="construction-icon">🚧</div>
-          <p className="construction-text">頁面建置中，敬請期待</p>
+        <div className={styles.constructionBox}>
+          <div className={styles.constructionIcon}>🚧</div>
+          <p className={styles.constructionText}>頁面建置中，敬請期待</p>
         </div>
         <Footer />
       </div>
-    </div>
+    </>
   );
 }

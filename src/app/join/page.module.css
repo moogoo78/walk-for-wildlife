@@ -1,32 +1,32 @@
-.page-join .intro-section {
+.introSection {
     background: var(--green-pale);
     padding: 30px;
     border-radius: 10px;
     margin-bottom: 40px;
     text-align: center;
 }
-.page-join .intro-section p {
+.introSection p {
     color: #555;
     font-size: 1.1em;
     line-height: 1.8;
     margin: 10px 0;
 }
-.page-join .join-form {
+.joinForm {
     background: #f9f9f9;
     padding: 40px;
     border-radius: 10px;
     max-width: 600px;
     margin: 0 auto;
 }
-.page-join .form-group { margin-bottom: 25px; }
-.page-join .form-group label {
+.formGroup { margin-bottom: 25px; }
+.formGroup label {
     display: block;
     color: var(--green-dark);
     font-weight: 500;
     margin-bottom: 8px;
     font-size: 1em;
 }
-.page-join .form-group input, .page-join .form-group textarea {
+.formGroup input, .formGroup textarea {
     width: 100%;
     padding: 12px 15px;
     border: 1px solid #ddd;
@@ -35,26 +35,26 @@
     font-size: 1em;
     transition: border-color 0.3s;
 }
-.page-join .form-group input:focus, .page-join .form-group textarea:focus {
+.formGroup input:focus, .formGroup textarea:focus {
     outline: none;
     border-color: var(--green);
 }
-.page-join .form-group textarea {
+.formGroup textarea {
     resize: vertical;
     min-height: 120px;
 }
-.page-join .checkbox-group { margin-top: 10px; }
-.page-join .checkbox-group label {
+.checkboxGroup { margin-top: 10px; }
+.checkboxGroup label {
     display: block;
     font-weight: normal;
     margin-bottom: 8px;
     color: #555;
 }
-.page-join .checkbox-group input[type="checkbox"] {
+.checkboxGroup input[type="checkbox"] {
     width: auto;
     margin-right: 8px;
 }
-.page-join .submit-btn {
+.submitBtn {
     background: var(--green-dark);
     color: #fff;
     padding: 12px 40px;
@@ -66,5 +66,5 @@
     transition: background 0.3s;
     width: 100%;
 }
-.page-join .submit-btn:hover { background: var(--green); }
-.page-join .required { color: #d44; }
+.submitBtn:hover { background: var(--green); }
+.required { color: #d44; }

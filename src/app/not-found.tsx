@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <div className="page-not-found">
+    <>
       <Navbar />
       <div className="page-content">
         <h1 className="page-title">找不到頁面</h1>
@@ -20,6 +20,6 @@ export default function NotFound() {
         </p>
         <Footer />
       </div>
-    </div>
+    </>
   );
 }

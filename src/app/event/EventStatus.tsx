@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import styles from './page.module.css';
 
 // 活動時間（台灣時間 UTC+8）
 const START = new Date('2026-09-19T11:00:00+08:00');
@@ -22,5 +23,5 @@ export default function EventStatus() {
   useEffect(() => {
     ref.current!.textContent = statusText(new Date());
   }, []);
-  return <div className="hero-status" id="event-status" ref={ref}></div>;
+  return <div className={styles.heroStatus} id="event-status" ref={ref}></div>;
 }

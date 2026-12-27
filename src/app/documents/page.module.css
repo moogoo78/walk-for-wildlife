@@ -1,0 +1,11 @@
+.constructionBox {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff8e6;
+    border: 2px dashed #d4a843;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.constructionIcon { font-size: 4em; margin-bottom: 20px; }
+.constructionText { color: #666; font-size: 1.2em; }

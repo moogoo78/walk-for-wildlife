@@ -5,7 +5,7 @@ import activities from '../../../data/activities.json';
 import outlets from '../../../data/outlets.json';
 import Activities from './Activities';
 import type { ActivitiesData, Outlets } from './types';
-import './page.css';
+import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '行動記錄',
@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function ActivitiesPage() {
   return (
-    <div className="page-activities">
+    <div className={styles.page}>
       <Navbar current="activities" />
 
       <div className="page-content">

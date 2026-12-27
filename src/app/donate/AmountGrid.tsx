@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import styles from './page.module.css';
 
 // 只是示意金額，實際金額在線上捐款頁填寫
 const AMOUNTS = [
@@ -15,11 +16,11 @@ const AMOUNTS = [
 export default function AmountGrid() {
   const [selected, setSelected] = useState(1);
   return (
-    <div className="amount-grid">
+    <div className={styles.amountGrid}>
       {AMOUNTS.map(({ amt, desc }, i) => (
-        <button key={amt} className={i === selected ? 'amount-btn active' : 'amount-btn'} onClick={() => setSelected(i)}>
-          <span className="amt">{amt}</span>{' '}
-          <span className="desc">{desc}</span>
+        <button key={amt} className={i === selected ? `${styles.amountBtn} ${styles.active}` : styles.amountBtn} onClick={() => setSelected(i)}>
+          <span className={styles.amt}>{amt}</span>{' '}
+          <span className={styles.desc}>{desc}</span>
         </button>
       ))}
     </div>
