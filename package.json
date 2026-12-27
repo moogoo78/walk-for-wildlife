@@ -7,7 +7,8 @@
     "dev": "next dev",
     "build": "next build && node scripts/legacy-redirects.mjs",
     "preview": "python3 -m http.server 8000 --bind 127.0.0.1 --directory out",
-    "lint": "eslint"
+    "lint": "eslint",
+    "compare": "node scripts/compare-pages.mjs"
   },
   "dependencies": {
     "@bprogress/next": "^3.2.12",
@@ -21,6 +22,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.5",
+    "playwright": "1.57.0",
     "typescript": "^5"
   },
   "engines": {

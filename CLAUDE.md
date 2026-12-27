@@ -14,6 +14,7 @@ pnpm dev          # dev server (default port 3000; moves to the next free port i
 pnpm build        # static export to out/ (+ legacy .html redirect pages)
 pnpm preview      # serve the built out/ at http://localhost:8000 (needs python3; run pnpm build first)
 pnpm lint
+pnpm compare      # visually compare the site at two points in time; default: main vs the current out/ (options: see scripts/compare-pages.mjs)
 ```
 
 There is no test suite.
