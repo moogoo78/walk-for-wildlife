@@ -1,6 +1,5 @@
 .page {
     --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    text-autospace: normal;
 }
 .asOf { color: #888; font-size: 0.75rem; font-weight: normal; margin-left: auto; }
 .asOf time { font-family: var(--mono); }

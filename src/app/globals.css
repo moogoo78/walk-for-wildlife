@@ -13,6 +13,7 @@ body {
     line-height: 1.8;
     color: #333;
     background: #f5f5f5;
+    text-autospace: normal;
 }
 /* Navigation */
 .navbar {
