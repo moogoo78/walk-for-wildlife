@@ -11,7 +11,7 @@ export default function Footer() {
         <p>✉️ <a href="mailto:taiwanwalkforwildlife@gmail.com">taiwanwalkforwildlife@gmail.com</a></p>
         <p>📍 臺北市文山區汀州路4段88號理學院大樓C202室</p>
       </div>
-      <p>為野生動物而走聯盟 &copy; 2026 Taiwan Wildlife Parade</p>
+      <p>為野生動物而走行動聯盟 &copy; Walk for Wildlife Association</p>
     </footer>
   );
 }

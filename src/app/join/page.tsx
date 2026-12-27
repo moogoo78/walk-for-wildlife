@@ -6,8 +6,8 @@ import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '加入我們',
-  description: '加入為野生動物而走聯盟，成為會員、志工或合作夥伴，一同為台灣野生動物保育發聲。',
-  keywords: '為野生動物而走聯盟,加入會員,志工招募,野生動物保育,生物多樣性,合作夥伴',
+  description: '加入為野生動物而走行動聯盟，成為會員、志工或合作夥伴，一同為台灣野生動物保育發聲。',
+  keywords: '為野生動物而走行動聯盟,加入會員,志工招募,野生動物保育,生物多樣性,合作夥伴',
   path: '/join/',
 });
 

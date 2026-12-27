@@ -7,8 +7,8 @@ import NewsList from './NewsList';
 // 站內已不提供連結（由行動記錄取代），保留頁面給既有的外部連結與搜尋結果
 export const metadata = pageMetadata({
   title: '訊息專區',
-  description: '為野生動物而走聯盟的最新活動、倡議行動與野生動物保育議題相關訊息。',
-  keywords: '野生動物保育,生物多樣性,流浪動物,遊蕩犬貓,為野生動物而走聯盟,最新消息,倡議活動',
+  description: '為野生動物而走行動聯盟的最新活動、倡議行動與野生動物保育議題相關訊息。',
+  keywords: '野生動物保育,生物多樣性,流浪動物,遊蕩犬貓,為野生動物而走行動聯盟,最新消息,倡議活動',
   path: '/news/',
 });
 

@@ -7,8 +7,8 @@ import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '捐款支持',
-  description: '支持為野生動物而走聯盟的勸募計畫，透過捐款協助推動野生動物保育教育與倡議行動。',
-  keywords: '為野生動物而走聯盟,捐款支持,勸募計畫,野生動物保育,生物多樣性,公益捐款',
+  description: '支持為野生動物而走行動聯盟的勸募計畫，透過捐款協助推動野生動物保育教育與倡議行動。',
+  keywords: '為野生動物而走行動聯盟,捐款支持,勸募計畫,野生動物保育,生物多樣性,公益捐款',
   path: '/donate/',
 });
 
@@ -19,7 +19,7 @@ export default function DonatePage() {
 
       {/* HERO */}
       <section className={styles.hero}>
-        <p className={styles.heroEyebrow}>為野生動物而走聯盟 &nbsp;·&nbsp; 2026 公益勸募</p>
+        <p className={styles.heroEyebrow}>為野生動物而走行動聯盟 &nbsp;·&nbsp; 2026 公益勸募</p>
         <h1>每一步，都是<em>野生動物</em><br />的一次機會</h1>
         <p className={styles.heroSub}>台灣的野生動物正因人為干擾而陷入困境。您的捐款將支持倡議遊行、校園教育、與政策推動——讓牠們的聲音被聽見。</p>
         <a href="https://walkforwildlife.neticrm.tw/civicrm/contribute/transact?reset=1&id=2" target="_blank" className={styles.heroBtn}>立即捐款支持</a>

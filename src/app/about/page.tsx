@@ -5,8 +5,8 @@ import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '組織章程',
-  description: '為野生動物而走聯盟組織章程全文，涵蓋本會宗旨、任務、會員制度與組織運作規範。',
-  keywords: '為野生動物而走聯盟,組織章程,社會團體,野生動物保育,生物多樣性',
+  description: '為野生動物而走行動聯盟組織章程全文，涵蓋本會宗旨、任務、會員制度與組織運作規範。',
+  keywords: '為野生動物而走行動聯盟,組織章程,社會團體,野生動物保育,生物多樣性',
   path: '/about/',
 });
 
@@ -16,13 +16,13 @@ export default function AboutPage() {
       <Navbar current="about" />
 
       <div className={styles.container}>
-        <h1>為野生動物而走聯盟章程</h1>
+        <h1>為野生動物而走行動聯盟章程</h1>
 
         <h2>第一章 總則</h2>
 
         <div className={styles.article}>
           <p className={styles.articleTitle}>第一條</p>
-          <p className={styles.articleContent}>本會名稱為為野生動物而走聯盟（以下簡稱本會）。</p>
+          <p className={styles.articleContent}>本會名稱為為野生動物而走行動聯盟（以下簡稱本會）。</p>
         </div>
 
         <div className={styles.article}>

@@ -5,8 +5,8 @@ import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '相關文獻',
-  description: '為野生動物而走聯盟整理的野生動物保育相關文獻與資料。',
-  keywords: '為野生動物而走聯盟,野生動物保育,文獻,資料,生物多樣性',
+  description: '為野生動物而走行動聯盟整理的野生動物保育相關文獻與資料。',
+  keywords: '為野生動物而走行動聯盟,野生動物保育,文獻,資料,生物多樣性',
   path: '/documents/',
 });
 

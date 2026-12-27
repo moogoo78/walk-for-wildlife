@@ -1,6 +1,6 @@
-# 為野生動物而走聯盟 官方網站
+# 為野生動物而走行動聯盟 官方網站
 
-Taiwan Wildlife Parade — 為野生動物而走聯盟官方網站原始碼。
+Walk for Wildlife Association — 為野生動物而走行動聯盟官方網站原始碼。
 
 本站以 [Next.js](https://nextjs.org/) 靜態輸出（static export）建置，透過 GitHub Pages 部署於 <https://walkforwildlife.org.tw>。
 
