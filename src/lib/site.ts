@@ -27,7 +27,8 @@ export function pageMetadata({ title, socialTitle, description, socialDescriptio
     ...(fullTitle && { title: { absolute: fullTitle } }),
     description,
     keywords,
-    robots: { index: true, follow: true },
+    // 測試站建置時設定 NOINDEX，避免被搜尋引擎收錄（見 .github/workflows/deploy.yml）
+    robots: process.env.NOINDEX ? { index: false } : { index: true, follow: true },
     alternates: { canonical: path },
     openGraph: {
       type: 'website',

@@ -29,6 +29,10 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
+        env:
+          # 測試用的 fork 可在 Settings → Secrets and variables → Actions → Variables 設定 NOINDEX=1，
+          # 讓各頁帶 noindex；正式 repo 不要設定
+          NOINDEX: ${{ vars.NOINDEX }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
