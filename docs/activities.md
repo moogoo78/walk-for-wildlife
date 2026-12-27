@@ -6,15 +6,15 @@
 source/工作成果登記表.xlsx   （不進版控）
         │  scripts/build_activities.py
         ▼
-activities.json （公開，commit）   ← activities.html 以 fetch 載入
-activities.html 內嵌媒體表（outlets，人工維護）
+data/activities.json （公開，commit）  ┐
+data/outlets.json 媒體表（人工維護）  ┴→ src/app/activities/ 在 Next.js 建置時讀入，渲染成靜態頁面
 ```
 
 - excel 是唯一的資料來源，建置腳本只讀不寫。
-- 建置：`python3 scripts/build_activities.py`（`--dry-run` 只檢查不寫檔；`--accept <id>` 見建置規則；`--fresh` 不與既有 `activities.json` 比對，用於整批重整資料）。
+- 建置資料：`python3 scripts/build_activities.py`（`--dry-run` 只檢查不寫檔；`--accept <id>` 見建置規則；`--fresh` 不與既有 `activities.json` 比對，用於整批重整資料）。
 - 「不公開」事件的細節（名稱、日期、連結、報導、合作單位…）**不得**出現在任何 commit 的檔案；只輸出彙總數字（見 `hidden`）。
 
-## `activities.json`
+## `data/activities.json`
 
 頂層為物件：
 
@@ -105,15 +105,13 @@ activities.html 內嵌媒體表（outlets，人工維護）
 
 ## 媒體表（outlets）
 
-內嵌於 `activities.html`：
+`data/outlets.json`：
 
-```html
-<script type="application/json" id="outlets-data">
+```json
 {
   "UDN": { "name": "聯合新聞網", "type": "平面/網路新聞", "aliases": ["聯合新聞網（寵物部落）"] },
   "CNA": { "name": "中央通訊社", "type": "通訊社" }
 }
-</script>
 ```
 
 - key 是有語意的簡稱（例如 `UDN`、`CNA`、`中時`、`自由`），**人工維護**；一旦發布不改名。

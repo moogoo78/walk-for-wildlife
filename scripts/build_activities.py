@@ -5,7 +5,7 @@
     python3 scripts/build_activities.py [XLSX] [--accept ID ...] [--dry-run] [--fresh]
 
 - excel 只讀不寫。
-- 媒體表從 activities.html 的 <script id="outlets-data"> 讀取（人工維護）。
+- 媒體表從 data/outlets.json 讀取（人工維護）。
 - 檢查失敗會列出所有問題並以非 0 結束，不寫出檔案。
 """
 import argparse
@@ -21,8 +21,8 @@ import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_XLSX = ROOT / "source" / "工作成果登記表.xlsx"
-OUT_JSON = ROOT / "activities.json"
-HTML = ROOT / "activities.html"
+OUT_JSON = ROOT / "data" / "activities.json"
+OUTLETS_JSON = ROOT / "data" / "outlets.json"
 
 # 「成果」表欄位 → JSON key（依表頭名稱取欄，不依欄位順序）
 EVENT_COLS = {
@@ -145,12 +145,10 @@ def parse_links(value, titles, where, p):
 
 
 def load_outlets(p):
-    m = re.search(r'<script type="application/json" id="outlets-data">(.*?)</script>',
-                  HTML.read_text(encoding="utf-8"), re.S)
-    if not m:
-        p.error(f"{HTML.name} 找不到 outlets-data 區塊")
+    if not OUTLETS_JSON.exists():
+        p.error(f"找不到媒體表 {OUTLETS_JSON.relative_to(ROOT)}")
         return {}, {}
-    outlets = json.loads(m.group(1))
+    outlets = json.loads(OUTLETS_JSON.read_text(encoding="utf-8"))
     by_name = {}
     for oid, o in outlets.items():
         for name in [o["name"], *o.get("aliases", [])]:
@@ -261,7 +259,7 @@ def build(xlsx, accept, p, fresh=False):
         name = text(r["outlet"])
         oid = outlet_by_name.get(name)
         if not oid:
-            p.error(f"{where}：媒體「{name}」不在媒體表（activities.html）")
+            p.error(f"{where}：媒體「{name}」不在媒體表（data/outlets.json）")
         elif text(r["outlet_type"]) and text(r["outlet_type"]) != outlets[oid]["type"]:
             p.error(f"{where}：媒體「{name}」類型「{text(r['outlet_type'])}」與媒體表「{outlets[oid]['type']}」不同")
         url = clean_url(r["url"], where, p)

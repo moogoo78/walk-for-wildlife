@@ -1,1 +1,10 @@
 source/
+
+# Next.js
+/node_modules/
+/.next/
+/out/
+/compare-report/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
