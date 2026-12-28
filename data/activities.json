@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-18",
   "type_categories": {
     "記者會": "政策倡議",
     "聲明／連署": "政策倡議",
@@ -14,6 +14,52 @@
     "其他": "其他"
   },
   "events": [
+    {
+      "id": "26-057",
+      "date": "2026-12-18",
+      "type": "聲明／連署",
+      "category": "政策倡議",
+      "title": "聲明：石虎「達文西」疑遭路殺，籲南投縣政府公開生態檢核成果、檢視道路保育責任",
+      "topics": [
+        "野生動物保育"
+      ],
+      "role": "主辦",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [
+        {
+          "url": "https://www.facebook.com/TaiwanWalkForWildlife/posts/pfbid02AmAauisH16jToRZS6MQkYHwyRujUPNB31b8y8btzZwooFNRBhSwBGMfZ5yPH1WkGl"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "outlet": "CNA",
+          "title": "石虎野放疑遭路殺 動保團體籲南投縣府重評估風險",
+          "url": "https://www.cna.com.tw/news/ahel/202612180203.aspx"
+        }
+      ]
+    },
+    {
+      "id": "26-056",
+      "date": "2026-12-15",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "屏東科技大學獸醫學系 講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
+      "result": "",
+      "links": [],
+      "reports": []
+    },
     {
       "id": "26-038",
       "date": "2026-12-15",
@@ -87,6 +133,24 @@
           "url": "https://www.mirrordaily.news/story/101188"
         }
       ]
+    },
+    {
+      "id": "26-055",
+      "date": "2026-11-25",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "北政國中 校園講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "台北市北政國中",
+      "result": "",
+      "links": [],
+      "reports": []
     },
     {
       "id": "26-035",
@@ -171,6 +235,24 @@
       "participants": null,
       "partners": "",
       "location": "新北市華僑高中",
+      "result": "",
+      "links": [],
+      "reports": []
+    },
+    {
+      "id": "26-054",
+      "date": "2026-11-02",
+      "type": "演講／座談",
+      "category": "實體活動",
+      "title": "新竹北極星自學諮詢中心 講座",
+      "topics": [
+        "遊蕩動物管理",
+        "推廣教育"
+      ],
+      "role": "",
+      "participants": null,
+      "partners": "",
+      "location": "",
       "result": "",
       "links": [],
       "reports": []
