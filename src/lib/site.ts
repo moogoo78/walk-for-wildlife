@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const SITE_URL = 'https://walkforwildlife.org.tw';
-export const SITE_NAME = '為野生動物而走聯盟';
+export const SITE_NAME = '為野生動物而走行動聯盟';
 const DEFAULT_IMAGE = '/banner.jpg';
 
 type PageMeta = {

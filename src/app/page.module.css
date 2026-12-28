@@ -1,13 +1,12 @@
-/* Banner */
-.banner {
-    width: 100%;
-    max-height: 400px;
-    overflow: hidden;
-}
+/* Banner：完整顯示不裁切，高度不超過視窗的一半與原圖高度（624px）；
+   寬度因此受限時置中，兩側補上與圖片左右邊緣相同的底色 */
+.banner { background: #111217; }
 .banner img {
-    width: 100%;
-    height: auto;
     display: block;
+    width: 100%;
+    max-width: min(50vh * 1640 / 624, 1640px); /* 圖片 1640×624，依高度上限換算寬度 */
+    height: auto;
+    margin: 0 auto;
 }
 /* Main container */
 .container {

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Website for 為野生動物而走聯盟 (Taiwan Wildlife Parade), built with **Next.js (App Router) as a fully static export** (`output: 'export'` → `out/`) and deployed to GitHub Pages at https://walkforwildlife.org.tw (the custom domain is set in the repo's Settings → Pages). Content is Traditional Chinese. There is no server: everything, including the data-driven pages, is rendered at build time.
+Website for 為野生動物而走行動聯盟 (Walk for Wildlife Association), built with **Next.js (App Router) as a fully static export** (`output: 'export'` → `out/`) and deployed to GitHub Pages at https://walkforwildlife.org.tw (the custom domain is set in the repo's Settings → Pages). Content is Traditional Chinese. There is no server: everything, including the data-driven pages, is rendered at build time.
 
 ## Running locally
 

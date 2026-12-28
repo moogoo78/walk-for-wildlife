@@ -4,10 +4,10 @@ import { pageMetadata } from '@/lib/site';
 import styles from './page.module.css';
 
 export const metadata = pageMetadata({
-  description: '為野生動物而走聯盟是關注野生動物保育與伴侶動物福祉的青年團體，致力於為無法言語的野生動物與遊蕩犬貓發聲，推動生物多樣性主流化與生態保育倡議。',
-  socialTitle: '為野生動物而走聯盟',
+  description: '為野生動物而走行動聯盟是關注野生動物保育與伴侶動物福祉的青年團體，致力於為無法言語的野生動物與遊蕩犬貓發聲，推動生物多樣性主流化與生態保育倡議。',
+  socialTitle: '為野生動物而走行動聯盟',
   socialDescription: '為無法言語的野生動物與遊蕩犬貓發聲，推動生物多樣性主流化與生態保育倡議。',
-  keywords: '野生動物保育,生物多樣性,流浪動物,遊蕩犬貓,為野生動物而走聯盟,Taiwan Wildlife Parade,生態保育,動物福祉',
+  keywords: '野生動物保育,生物多樣性,流浪動物,遊蕩犬貓,為野生動物而走行動聯盟,Walk for Wildlife Association,生態保育,動物福祉',
   path: '/',
 });
 

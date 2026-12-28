@@ -5,8 +5,8 @@ import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '組織架構',
-  description: '為野生動物而走聯盟的組織架構，包含理事會、監事會與工作團隊成員介紹。',
-  keywords: '為野生動物而走聯盟,組織架構,理事會,監事會,野生動物保育,生物多樣性',
+  description: '為野生動物而走行動聯盟的組織架構，包含理事會、監事會與工作團隊成員介紹。',
+  keywords: '為野生動物而走行動聯盟,組織架構,理事會,監事會,野生動物保育,生物多樣性',
   path: '/member/',
 });
 

@@ -196,6 +196,7 @@ body:has(.page) { background: #fff; }
     margin-bottom: 16px;
 }
 .amountBtn {
+    display: block;
     border: 2px solid #ddd;
     background: #fff;
     border-radius: 10px;
@@ -203,6 +204,10 @@ body:has(.page) { background: #fff; }
     cursor: pointer;
     transition: all 0.2s;
     font-family: inherit;
+    font-size: 13.3333px; /* 原為 button，沿用瀏覽器給 button 的字級與行高 */
+    line-height: normal;
+    text-align: center;
+    text-decoration: none;
 }
 .amountBtn .amt {
     display: block;

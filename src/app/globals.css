@@ -13,6 +13,7 @@ body {
     line-height: 1.8;
     color: #333;
     background: #f5f5f5;
+    text-autospace: normal;
 }
 /* Navigation */
 .navbar {
@@ -55,6 +56,7 @@ body {
 .nav-menu .dropdown > a::after { content: ' ▾'; font-size: 0.8em; }
 .nav-menu .dropdown-menu {
     display: none;
+    list-style: none;
     position: absolute;
     top: 100%;
     left: 0;

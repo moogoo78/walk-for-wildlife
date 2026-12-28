@@ -9,7 +9,7 @@ import styles from './page.module.css';
 
 export const metadata = pageMetadata({
   title: '行動記錄',
-  description: '為野生動物而走聯盟歷年行動記錄：記者會、政策遊說、演講、擺攤與媒體報導紀錄。',
+  description: '為野生動物而走行動聯盟歷年行動記錄：記者會、政策遊說、演講、擺攤與媒體報導紀錄。',
   path: '/activities/',
 });
 
