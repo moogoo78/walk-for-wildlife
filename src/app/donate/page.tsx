@@ -95,10 +95,6 @@ export default function DonatePage() {
 
           <AmountGrid />
 
-          <a href="https://walkforwildlife.neticrm.tw/civicrm/contribute/transact?reset=1&id=2" target="_blank" className={styles.donateMainBtn}>
-            前往線上捐款 →
-          </a>
-
           <div className={styles.trustBadges}>
             <span className={styles.trustBadge}><span className={styles.dot}></span>衛福部許可勸募</span>{' '}
             <span className={styles.trustBadge}><span className={styles.dot}></span>捐款可開立收據</span>{' '}
