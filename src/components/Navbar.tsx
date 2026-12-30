@@ -48,9 +48,15 @@ export default function Navbar({ current }: { current?: NavKey }) {
     });
   };
 
+  // 同一頁的 #hash 連結不會換頁，手機選單不收起會蓋住捲到的位置
+  const closeMenu = () => {
+    setMenuOpen(false);
+    setOpenGroups(new Set());
+  };
+
   const link = (item: Item) => (
     <li key={item.href}>
-      <Link href={item.href} className={item.key && item.key === current ? 'active' : undefined}>
+      <Link href={item.href} className={item.key && item.key === current ? 'active' : undefined} onClick={closeMenu}>
         {item.label}
       </Link>
     </li>
