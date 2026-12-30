@@ -1,7 +1,6 @@
 import Footer from '@/components/Footer';
 import Navbar from '@/components/Navbar';
 import { pageMetadata } from '@/lib/site';
-import AmountGrid from './AmountGrid';
 import DisclosureCard from './DisclosureCard';
 import styles from './page.module.css';
 
@@ -19,10 +18,9 @@ export default function DonatePage() {
 
       {/* HERO */}
       <section className={styles.hero}>
-        <p className={styles.heroEyebrow}>為野生動物而走行動聯盟 &nbsp;·&nbsp; 2026 公益勸募</p>
+        <p className={styles.heroEyebrow}>為野生動物而走行動聯盟 &nbsp;·&nbsp; 公益勸募</p>
         <h1>每一步，都是<em>野生動物</em><br />的一次機會</h1>
         <p className={styles.heroSub}>台灣的野生動物正因人為干擾而陷入困境。您的捐款將支持倡議遊行、校園教育、與政策推動——讓牠們的聲音被聽見。</p>
-        <a href="https://walkforwildlife.neticrm.tw/civicrm/contribute/transact?reset=1&id=2" target="_blank" className={styles.heroBtn}>立即捐款支持</a>
         <div className={styles.heroScroll}>繼續閱讀了解更多<span>↓</span></div>
       </section>
 
@@ -32,7 +30,7 @@ export default function DonatePage() {
           <h2>我們的行動足跡</h2>
           <div className={styles.impactGrid}>
             <div className={styles.impactItem}>
-              <div className={styles.number}>2</div>
+              <div className={styles.number}>3</div>
               <div className={styles.unit}>屆</div>
               <div className={styles.label}>倡議遊行<br />成功舉辦</div>
             </div>
@@ -45,11 +43,6 @@ export default function DonatePage() {
               <div className={styles.number}>3</div>
               <div className={styles.unit}>大訴求</div>
               <div className={styles.label}>不餵食・不棄養<br />TNSA 取代 TNR</div>
-            </div>
-            <div className={styles.impactItem}>
-              <div className={styles.number}>250</div>
-              <div className={styles.unit}>萬</div>
-              <div className={styles.label}>本次勸募目標<br />（新台幣）</div>
             </div>
           </div>
         </div>
@@ -90,53 +83,18 @@ export default function DonatePage() {
       {/* DONATE CARD */}
       <div className={styles.donateCardWrap}>
         <div className={styles.donateCard}>
-          <h2>選擇您的支持力度</h2>
-          <p className={styles.subtitle}>每一筆捐款都將直接用於倡議活動與全台教育推廣</p>
-
-          <AmountGrid />
-
-          <div className={styles.trustBadges}>
-            <span className={styles.trustBadge}><span className={styles.dot}></span>衛福部許可勸募</span>{' '}
-            <span className={styles.trustBadge}><span className={styles.dot}></span>捐款可開立收據</span>{' '}
-            <a className={styles.trustBadge} href="#disclosure" style={{ textDecoration: 'none' }}><span className={styles.dot}></span>資訊公開透明</a>
-          </div>
+          <h2>2026 年勸募活動已結束</h2>
+          <p className={styles.subtitle}>感謝每一位支持野生動物的您。2026 年的勸募活動已於 2026/12/31 結束，目前不再接受捐款；新的勸募活動將於近期公布。</p>
+          <a href="#disclosure" className={styles.donateMainBtn}>查看 2026 年勸募徵信</a>
         </div>
       </div>
-
-      {/* PERMIT INFO */}
-      <section className={styles.permitSection}>
-        <div className={styles.permitInner}>
-          <h2>勸募計畫資訊</h2>
-          <div className={styles.permitGrid}>
-            <div className={styles.permitItem}>
-              <div className={styles.label}>活動名稱</div>
-              <div className={styles.value}>「第三屆為野生動物而走」倡議遊行與全台巡迴教育課程計畫</div>
-            </div>
-            <div className={styles.permitItem}>
-              <div className={styles.label}>勸募活動期間</div>
-              <div className={styles.value}>2026/01/08 – 2026/12/31</div>
-            </div>
-            <div className={styles.permitItem}>
-              <div className={styles.label}>預募金額</div>
-              <div className={styles.value}>新台幣 2,500,000 元整</div>
-            </div>
-            <div className={styles.permitItem}>
-              <div className={styles.label}>活動許可文號</div>
-              <div className={styles.value}>衛部救字第1151360036號</div>
-            </div>
-          </div>
-          <div className={styles.permitLink}>
-            <a href="https://sasw.mohw.gov.tw/app39/fundactivity/fundactivityDetails/18798606" target="_blank">🔗 查看公益勸募管理系統登載資訊</a>
-          </div>
-        </div>
-      </section>
 
       {/* DONATION DISCLOSURE (捐款徵信) */}
       <section className={styles.disclosureSection} id="disclosure">
         <div className={styles.disclosureInner}>
-          <h2>捐款徵信</h2>
+          <h2>2026 年勸募徵信</h2>
           <p className={styles.disclosureNote}>
-            感謝每一位支持野生動物的您。以下依徵信期間列示本會捐款明細（衛部救字第1151360036號）。
+            感謝每一位支持野生動物的您。以下依徵信期間列示本會 2026 年勸募活動的捐款明細。
             為尊重捐款人意願並保護個人資料，部分姓名以善心人士或去識別化方式呈現。
           </p>
 
@@ -228,29 +186,6 @@ export default function DonatePage() {
             </DisclosureCard>
           </div>
         </div>
-      </section>
-
-      {/* BANK TRANSFER */}
-      <section className={styles.bankSection} id="bank-transfer" style={{ display: 'none' }}>
-        <h2>匯款轉帳</h2>
-        <p className={styles.bankNote}>匯款完成後，請填寫捐款表單以利開立收據。</p>
-        <div className={styles.bankBox}>
-          <div className={styles.bankField}>
-            <div className={styles.label}>郵局名稱</div>
-            <div className={styles.value}>文山萬盛郵局（局號 000197-2）</div>
-          </div>
-          <div className={styles.bankField}>
-            <div className={styles.label}>戶名</div>
-            <div className={styles.value}>社團法人為野生動物而走行動聯盟</div>
-          </div>
-          <div className={styles.bankField}>
-            <div className={styles.label}>帳號</div>
-            <div className={styles.value}>00019720115168</div>
-          </div>
-        </div>
-        <a href="https://forms.gle/H6Tm3rekSu7Np3i3A" target="_blank" className={styles.bankFormLink}>
-          ✏️ 填寫捐款表單
-        </a>
       </section>
 
       <Footer />
