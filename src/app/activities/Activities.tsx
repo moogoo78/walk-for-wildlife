@@ -121,7 +121,7 @@ export default function Activities({ data, outlets }: { data: ActivitiesData; ou
 
   useLayoutEffect(() => {
     if (!scrollToRef.current) return;
-    document.getElementById(scrollToRef.current)?.scrollIntoView({ block: 'start' });
+    document.getElementById(scrollToRef.current)?.scrollIntoView({ block: 'start', behavior: 'instant' });
     scrollToRef.current = null;
   });
 

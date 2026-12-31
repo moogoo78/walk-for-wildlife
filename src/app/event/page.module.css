@@ -1,5 +1,3 @@
-/* 章節錨點平滑捲動（只在此頁） */
-html:has(.page) { scroll-behavior: smooth; }
 /* Hero */
 .hero {
     background: var(--olive);

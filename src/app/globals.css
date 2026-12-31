@@ -8,6 +8,9 @@
     --bg-pale: #f8faf8;    /* 區塊淺底 */
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+}
 body {
     font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
     line-height: 1.8;
