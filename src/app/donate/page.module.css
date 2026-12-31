@@ -379,6 +379,13 @@ body:has(.page) { background: #fff; }
     padding: 60px 20px 70px;
     border-top: 1px solid #e0eee2;
 }
+/* 徵信區在頁尾，跳過來時捲動距離短，閃一下黃色讓人知道到了 */
+.disclosureSection:target {
+    animation: targetFlash 1.6s ease-out;
+}
+@keyframes targetFlash {
+    15% { background: #fcefb4; }
+}
 .disclosureInner {
     max-width: 960px;
     margin: 0 auto;
